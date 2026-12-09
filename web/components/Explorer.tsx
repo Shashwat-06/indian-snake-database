@@ -1,13 +1,41 @@
 "use client";
 
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import type { LanguageInfo, SnakeSummary, StateInfo } from "@/lib/data";
-import { VENOM_FILTER_LABELS, displayName } from "@/lib/format";
-import { VenomBadge } from "./VenomBadge";
+import { displayName } from "@/lib/format";
+import { DANGER_GROUPS, DangerIcon, VenomBadge, dangerGroup, type DangerGroup } from "./VenomBadge";
 
 const PAGE = 48;
+
+type Filters = { q: string; state: string; danger: DangerGroup | ""; family: string; lang: string; bigFour: boolean };
+const EMPTY: Filters = { q: "", state: "", danger: "", family: "", lang: "", bigFour: false };
+
+// Filters live in the address bar (e.g. /?state=KL&danger=danger), so any view can be shared as a link.
+function readUrl(): Filters {
+  const p = new URLSearchParams(window.location.search);
+  const danger = p.get("danger") ?? "";
+  return {
+    q: p.get("q") ?? "",
+    state: (p.get("state") ?? "").toUpperCase(),
+    danger: (["danger", "mild", "unknown", "harmless"].includes(danger) ? danger : "") as Filters["danger"],
+    family: p.get("family") ?? "",
+    lang: p.get("lang") ?? "",
+    bigFour: p.get("big4") === "1",
+  };
+}
+
+function writeUrl(f: Filters) {
+  const p = new URLSearchParams();
+  if (f.q) p.set("q", f.q);
+  if (f.state) p.set("state", f.state);
+  if (f.danger) p.set("danger", f.danger);
+  if (f.family) p.set("family", f.family);
+  if (f.lang) p.set("lang", f.lang);
+  if (f.bigFour) p.set("big4", "1");
+  const qs = p.toString();
+  window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
+}
 
 export function Explorer({
   snakes,
@@ -18,107 +46,130 @@ export function Explorer({
   states: StateInfo[];
   languages: LanguageInfo[];
 }) {
-  const params = useSearchParams();
-  const [q, setQ] = useState("");
-  const [state, setState] = useState("");
-  const [venom, setVenom] = useState("");
-  const [family, setFamily] = useState("");
-  const [lang, setLang] = useState("");
-  const [bigFour, setBigFour] = useState(false);
+  const [f, setF] = useState<Filters>(EMPTY);
+  const [ready, setReady] = useState(false);
   const [shown, setShown] = useState(PAGE);
 
-  // Filters can come from the address bar, e.g. /?state=KL (links from the States page).
   useEffect(() => {
-    setQ(params.get("q") ?? "");
-    setState((params.get("state") ?? "").toUpperCase());
-    setVenom(params.get("venom") ?? "");
-    setFamily(params.get("family") ?? "");
-    setLang(params.get("lang") ?? "");
-  }, [params]);
+    setF(readUrl());
+    setReady(true);
+  }, []);
+  useEffect(() => {
+    if (ready) writeUrl(f);
+    setShown(PAGE);
+  }, [f, ready]);
 
-  useEffect(() => setShown(PAGE), [q, state, venom, family, bigFour]);
+  const set = <K extends keyof Filters>(key: K, value: Filters[K]) => setF((old) => ({ ...old, [key]: value }));
 
   const families = useMemo(() => Array.from(new Set(snakes.map((s) => s.family))).sort(), [snakes]);
   const langsWithNames = languages.filter((l) => l.snakes_with_names > 0);
+  const stateName = states.find((s) => s.code === f.state)?.name;
 
-  const results = useMemo(() => {
-    const needle = q.trim().toLowerCase();
+  // Everything except the danger filter, so the danger chips can show counts.
+  const base = useMemo(() => {
+    const needle = f.q.trim().toLowerCase();
     return snakes.filter(
       (s) =>
         (!needle || s.search.includes(needle)) &&
-        (!state || s.states.includes(state)) &&
-        (!venom || s.venom.status === venom) &&
-        (!family || s.family === family) &&
-        (!bigFour || s.big_four),
+        (!f.state || s.states.includes(f.state)) &&
+        (!f.family || s.family === f.family) &&
+        (!f.bigFour || s.big_four),
     );
-  }, [snakes, q, state, venom, family, bigFour]);
+  }, [snakes, f.q, f.state, f.family, f.bigFour]);
 
-  const clear = () => {
-    setQ("");
-    setState("");
-    setVenom("");
-    setFamily("");
-    setBigFour(false);
-  };
-  const filtered = q || state || venom || family || bigFour;
+  const counts = useMemo(() => {
+    const c: Record<DangerGroup, number> = { danger: 0, mild: 0, unknown: 0, harmless: 0 };
+    base.forEach((s) => c[dangerGroup(s.venom.status)]++);
+    return c;
+  }, [base]);
+
+  const results = f.danger ? base.filter((s) => dangerGroup(s.venom.status) === f.danger) : base;
+  const filtered = f.q || f.state || f.danger || f.family || f.bigFour;
 
   return (
-    <section className="explorer" aria-label="Search snakes">
-      <div className="filters">
-        <label className="search">
-          <span className="sr-only">Search</span>
-          <input
-            type="search"
-            placeholder="Search any name: cobra, नाग, நாகம், Naja naja…"
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-          />
-        </label>
-        <select value={state} onChange={(e) => setState(e.target.value)} aria-label="State">
-          <option value="">All states</option>
-          {states.map((s) => (
-            <option key={s.code} value={s.code}>
-              {s.name} ({s.snake_count})
-            </option>
+    <section className="explorer" aria-label="Find snakes">
+      <div className="finder">
+        <div className="finder-row">
+          <label className="finder-state">
+            <span>Where are you?</span>
+            <select value={f.state} onChange={(e) => set("state", e.target.value)}>
+              <option value="">All of India</option>
+              {states.map((s) => (
+                <option key={s.code} value={s.code}>
+                  {s.name} ({s.snake_count})
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="finder-search">
+            <span>Search any name</span>
+            <input
+              type="search"
+              placeholder="cobra, नाग, நாகம், Naja naja…"
+              value={f.q}
+              onChange={(e) => set("q", e.target.value)}
+            />
+          </label>
+        </div>
+
+        <div className="chips-row" role="group" aria-label="Danger level">
+          <button className={`chip ${f.danger === "" ? "on" : ""}`} onClick={() => set("danger", "")}>
+            All <b>{base.length}</b>
+          </button>
+          {DANGER_GROUPS.map((g) => (
+            <button
+              key={g.key}
+              className={`chip chip-${g.key} ${f.danger === g.key ? "on" : ""}`}
+              onClick={() => set("danger", f.danger === g.key ? "" : g.key)}
+              title={g.hint}
+            >
+              <DangerIcon group={g.key} size={14} /> {g.label} <b>{counts[g.key]}</b>
+            </button>
           ))}
-        </select>
-        <select value={venom} onChange={(e) => setVenom(e.target.value)} aria-label="Venom">
-          <option value="">Any venom status</option>
-          {Object.entries(VENOM_FILTER_LABELS).map(([k, v]) => (
-            <option key={k} value={k}>
-              {v}
-            </option>
-          ))}
-        </select>
-        <select value={family} onChange={(e) => setFamily(e.target.value)} aria-label="Family">
-          <option value="">All families</option>
-          {families.map((f) => (
-            <option key={f} value={f}>
-              {f}
-            </option>
-          ))}
-        </select>
-        <select value={lang} onChange={(e) => setLang(e.target.value)} aria-label="Show names in">
-          <option value="">Names in: English</option>
-          {langsWithNames.map((l) => (
-            <option key={l.code} value={l.code}>
-              Names in: {l.name}
-              {l.native_name ? ` (${l.native_name})` : ""}
-            </option>
-          ))}
-        </select>
-        <label className="check">
-          <input type="checkbox" checked={bigFour} onChange={(e) => setBigFour(e.target.checked)} />
-          Big Four only
-        </label>
+        </div>
+
+        <details className="more-filters">
+          <summary>More filters</summary>
+          <div className="finder-row">
+            <select value={f.family} onChange={(e) => set("family", e.target.value)} aria-label="Family">
+              <option value="">All families</option>
+              {families.map((x) => (
+                <option key={x} value={x}>
+                  {x}
+                </option>
+              ))}
+            </select>
+            <select value={f.lang} onChange={(e) => set("lang", e.target.value)} aria-label="Show names in">
+              <option value="">Show names in: English</option>
+              {langsWithNames.map((l) => (
+                <option key={l.code} value={l.code}>
+                  Show names in: {l.name}
+                  {l.native_name ? ` (${l.native_name})` : ""}
+                </option>
+              ))}
+            </select>
+            <label className="check">
+              <input type="checkbox" checked={f.bigFour} onChange={(e) => set("bigFour", e.target.checked)} />
+              Only the &quot;Big Four&quot;
+            </label>
+          </div>
+        </details>
       </div>
 
+      {f.danger === "danger" && stateName && (
+        <p className="callout">
+          <DangerIcon group="danger" /> {results.length} dangerous snake{results.length === 1 ? "" : "s"} recorded in{" "}
+          {stateName}. If one bites, go straight to a hospital with anti-snake venom.
+        </p>
+      )}
+
       <p className="result-count">
-        {results.length} of {snakes.length} snakes{filtered ? " match" : ""} · most dangerous first
+        {results.length} of {snakes.length} snakes
+        {stateName ? ` in ${stateName}` : ""} · most dangerous first
         {filtered ? (
           <>
             {" · "}
-            <button className="link-button" onClick={clear}>
+            <button className="link-button" onClick={() => setF({ ...EMPTY, lang: f.lang })}>
               clear filters
             </button>
           </>
@@ -127,10 +178,11 @@ export function Explorer({
 
       <ul className="cards">
         {results.slice(0, shown).map((s) => {
-          const local = lang ? s.local_names[lang]?.[0] : null;
+          const g = dangerGroup(s.venom.status);
+          const local = f.lang ? s.local_names[f.lang]?.[0] : null;
           return (
             <li key={s.slug}>
-              <Link href={`/snakes/${s.slug}/`} className="card">
+              <Link href={`/snakes/${s.slug}/`} className={`card card-${g}`}>
                 <div className="card-top">
                   <VenomBadge status={s.venom.status} label={s.venom.label} />
                   {s.big_four && <span className="tag tag-dark">Big Four</span>}
@@ -138,7 +190,7 @@ export function Explorer({
                 </div>
                 <h3>{displayName(s)}</h3>
                 <p className="sci">{s.scientific_name}</p>
-                {lang && <p className={local ? "local" : "local missing"}>{local ?? "No name yet in this language"}</p>}
+                {f.lang && <p className={local ? "local" : "local missing"}>{local ?? "No name yet in this language"}</p>}
                 <p className="meta">
                   {s.family}
                   {s.max_length_cm ? ` · up to ${Math.round(s.max_length_cm)} cm` : ""}

@@ -121,3 +121,9 @@ export const LINK_LABELS: Record<string, string> = {
   itis: "ITIS",
   iucn_red_list: "IUCN Red List",
 };
+
+// Capitalise the first letter of a sentence taken from the data.
+export function cap(text: string | null | undefined): string {
+  if (!text) return "";
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}

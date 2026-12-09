@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { VenomBadge } from "@/components/VenomBadge";
+import { DangerIcon, VenomBadge, dangerGroup } from "@/components/VenomBadge";
 import { getIndex, getLanguages, getSnake, type Snake } from "@/lib/data";
-import { LINK_LABELS, MONTHS, label, list, pattern, range, splitSources } from "@/lib/format";
-import { issuesUrl } from "@/lib/site";
+import { LINK_LABELS, MONTHS, cap, label, list, pattern, range, splitSources } from "@/lib/format";
+import { SITE, issuesUrl } from "@/lib/site";
+import { pairSlug } from "@/lib/pairs";
 
 export const dynamicParams = false;
 
@@ -54,7 +55,9 @@ function MonthBars({ counts }: { counts: number[] }) {
 
 export default async function SnakePage({ params }: Props) {
   const { slug } = await params;
-  if (!getIndex().some((s) => s.slug === slug)) notFound();
+  const index = getIndex();
+  if (!index.some((s) => s.slug === slug)) notFound();
+  const indian = new Set(index.map((x) => x.slug));
   const s = getSnake(slug);
   const en = englishName(s);
   const langNames = Object.fromEntries(getLanguages().map((l) => [l.code, l]));
@@ -65,6 +68,15 @@ export default async function SnakePage({ params }: Props) {
   const sources = splitSources(s.sources.facts);
   const months = s.where.records_by_month;
   const recordedMonths = s.where.active_months;
+  const group = dangerGroup(v.status);
+  const glance: [string, string][] = [
+    ["Danger", v.label],
+    ["Max length", s.identify.max_length_cm ? `${Math.round(s.identify.max_length_cm)} cm` : "Not recorded"],
+    ["Active", label(s.life.activity) || "Not recorded"],
+    ["Lives", list(s.life.lifestyle) || "Not recorded"],
+    ["Near homes", label(s.safety.seen_near_homes) || "Not recorded"],
+    ["In India", s.where.india.states.length ? `${s.where.india.states.length} state${s.where.india.states.length === 1 ? "" : "s"}` : "Not recorded"],
+  ];
 
   return (
     <article className="snake">
@@ -89,8 +101,19 @@ export default async function SnakePage({ params }: Props) {
         </div>
       </header>
 
+      <dl className={`glance glance-${group}`} aria-label="At a glance">
+        {glance.map(([k, val]) => (
+          <div key={k}>
+            <dt>{k}</dt>
+            <dd>{k === "Danger" ? (<><DangerIcon group={group} /> {val}</>) : val}</dd>
+          </div>
+        ))}
+      </dl>
+
       <section className={`panel safety ${dangerous ? "safety-danger" : "safety-calm"}`} aria-label="Safety">
-        <h2>Safety</h2>
+        <h2>
+          <DangerIcon group={group} size={20} /> Safety
+        </h2>
         <p className="advice">{v.advice}</p>
         <dl className="facts">
           <Row name="Bite symptoms" value={v.bite_symptoms} />
@@ -161,10 +184,19 @@ export default async function SnakePage({ params }: Props) {
             <ul className="lookalikes">
               {s.identify.lookalikes.map((l) => (
                 <li key={l.slug}>
-                  <Link href={`/snakes/${l.slug}/`}>{l.english_name ?? l.scientific_name}</Link>{" "}
+                  {indian.has(l.slug) ? (
+                    <Link href={`/snakes/${l.slug}/`}>{l.english_name ?? l.scientific_name}</Link>
+                  ) : (
+                    <span>{l.english_name ?? l.scientific_name}</span>
+                  )}{" "}
                   <VenomBadge status={l.venom.status} label={l.venom.label} />
                   <span className="sci"> {l.scientific_name}</span>
-                  {l.how_to_tell_apart && <p>{l.how_to_tell_apart}</p>}
+                  {l.how_to_tell_apart && <p>{cap(l.how_to_tell_apart)}</p>}
+                  {indian.has(l.slug) && (
+                    <Link className="compare-link" href={`/compare/${pairSlug(s.slug, l.slug)}/`}>
+                      Compare side by side →
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>
@@ -286,8 +318,20 @@ export default async function SnakePage({ params }: Props) {
         </ul>
       </section>
 
-      <section className="panel sources" aria-label="Sources">
-        <h2>Sources for this page</h2>
+      <section className="panel cite" aria-label="Credit">
+        <h2>Using this information?</h2>
+        <p className="small">
+          It&apos;s free to reuse under CC BY-SA 4.0 if you credit the project. Copy this credit line:
+        </p>
+        <p className="cite-box">
+          {`${en ? `${en} (${s.scientific_name})` : s.scientific_name}. Indian Snake Database by ${SITE.author.name}, ${SITE.url}/snakes/${s.slug}/, CC BY-SA 4.0.`}
+        </p>
+      </section>
+
+      <details className="panel sources" aria-label="Sources">
+        <summary>
+          <h2>Sources for this page ({sources.length})</h2>
+        </summary>
         {sources.length > 0 ? (
           <ol>
             {sources.map((src, i) => (
@@ -314,7 +358,7 @@ export default async function SnakePage({ params }: Props) {
           with a source.
           {s.completeness != null && ` This page is about ${Math.round(s.completeness * 100)}% complete.`}
         </p>
-      </section>
+      </details>
     </article>
   );
 }

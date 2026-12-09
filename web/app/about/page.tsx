@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { getCredits, getStats } from "@/lib/data";
 import { SITE, issuesUrl } from "@/lib/site";
 
@@ -87,9 +88,9 @@ export default function AboutPage() {
       <h2>Use the data</h2>
       <p>
         Everything is free to use, including commercially, under{" "}
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>: credit this project and its
-        sources, and share changes under the same licence. The code is MIT-licensed. Download the SQLite database and
-        spreadsheets from <a href={SITE.repo}>GitHub</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, as long as you{" "}
+        <strong>credit the project and its sources</strong>. Downloads, the API and the exact credit line are on the{" "}
+        <Link href="/data/">Data &amp; API page</Link>. The code is MIT-licensed.
       </p>
       <p>
         <strong>Please cite:</strong> {SITE.author.name} (2026). {SITE.name}, {SITE.version}. {SITE.repo}
