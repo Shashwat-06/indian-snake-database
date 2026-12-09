@@ -1,0 +1,9826 @@
+{
+ "meta": {
+  "source": "GBIF.org occurrence search API",
+  "licences": [
+   "CC0_1_0",
+   "CC_BY_4_0"
+  ],
+  "filters": "country=IN, hasCoordinate, no geospatial issues, present",
+  "max_records_per_species": 3000,
+  "accessed": "2026-12-04"
+ },
+ "species": {
+  "Acrochordus granulatus": {
+   "gbif_key": 2472757,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Andaman and Nicobar": 2,
+    "Maharashtra": 1,
+    "Tamil Nadu": 2,
+    "Odisha": 1
+   },
+   "months": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 2
+   }
+  },
+  "Ahaetulla anomala": {
+   "gbif_key": 9328272,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Chhattisgarh": 1,
+    "West Bengal": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Ahaetulla borealis": {
+   "gbif_key": 10893621,
+   "match": "accepted",
+   "records": 52,
+   "states": {
+    "Karnataka": 32,
+    "Maharashtra": 18,
+    "Goa": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    11,
+    9,
+    1,
+    10,
+    14,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 51,
+    "d04aa5ef-c604-457c-92e8-e8c9a88a1eef": 1
+   }
+  },
+  "Ahaetulla dispar": {
+   "gbif_key": 2453383,
+   "match": "accepted",
+   "records": 16,
+   "states": {
+    "Kerala": 11,
+    "Tamil Nadu": 4,
+    "Karnataka": 1
+   },
+   "months": [
+    0,
+    1,
+    0,
+    1,
+    2,
+    2,
+    1,
+    1,
+    3,
+    4,
+    0,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 10,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1
+   }
+  },
+  "Ahaetulla farnsworthi": {
+   "gbif_key": 10730223,
+   "match": "accepted",
+   "records": 64,
+   "states": {
+    "Karnataka": 64
+   },
+   "months": [
+    4,
+    2,
+    5,
+    6,
+    5,
+    5,
+    4,
+    7,
+    6,
+    8,
+    5,
+    6
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 61,
+    "5118b71e-6eb2-45c7-a52d-a4d61a5b9dc0": 2,
+    "d04aa5ef-c604-457c-92e8-e8c9a88a1eef": 1
+   }
+  },
+  "Ahaetulla flavescens": {
+   "gbif_key": null,
+   "match": "no exact match (EXACT)"
+  },
+  "Ahaetulla isabellina": {
+   "gbif_key": 10797449,
+   "match": "accepted",
+   "records": 37,
+   "states": {
+    "Kerala": 20,
+    "Tamil Nadu": 17
+   },
+   "months": [
+    1,
+    2,
+    0,
+    3,
+    0,
+    4,
+    2,
+    2,
+    1,
+    14,
+    4,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 30,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 2,
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 3,
+    "d04aa5ef-c604-457c-92e8-e8c9a88a1eef": 2
+   }
+  },
+  "Ahaetulla laudankia": {
+   "gbif_key": 10859535,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Andhra Pradesh": 1,
+    "Odisha": 3
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "675a4327-9125-4bb1-99a1-e6e930ce6eae": 3
+   }
+  },
+  "Ahaetulla longirostris": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Ahaetulla malabarica": {
+   "gbif_key": 10826619,
+   "match": "accepted",
+   "records": 26,
+   "states": {
+    "Kerala": 24,
+    "Karnataka": 2
+   },
+   "months": [
+    1,
+    0,
+    0,
+    1,
+    4,
+    2,
+    0,
+    0,
+    2,
+    3,
+    10,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 25,
+    "d04aa5ef-c604-457c-92e8-e8c9a88a1eef": 1
+   }
+  },
+  "Ahaetulla nasuta": {
+   "gbif_key": 2453329,
+   "match": "accepted",
+   "records": 91,
+   "states": {
+    "Maharashtra": 20,
+    "Tamil Nadu": 31,
+    "Karnataka": 33,
+    "Telangana": 1,
+    "Odisha": 1,
+    "Gujarat": 1,
+    "Kerala": 2
+   },
+   "months": [
+    11,
+    3,
+    1,
+    0,
+    4,
+    6,
+    8,
+    15,
+    12,
+    16,
+    9,
+    4
+   ],
+   "datasets": {
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 2,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 51,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 16,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 2,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 10,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 5,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 4,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1
+   }
+  },
+  "Ahaetulla oxyrhynca": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Ahaetulla perroteti": {
+   "gbif_key": 2453386,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Kerala": 3,
+    "Tamil Nadu": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Ahaetulla prasina": {
+   "gbif_key": 2453368,
+   "match": "accepted",
+   "records": 6,
+   "states": {
+    "Arunachal Pradesh": 2,
+    "Mizoram": 2,
+    "Assam": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "92169602-7d1c-4dd7-8fc3-dd453c6e1e52": 2
+   }
+  },
+  "Ahaetulla pulverulenta": {
+   "gbif_key": 2453359,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Karnataka": 2,
+    "Tamil Nadu": 1,
+    "Andhra Pradesh": 1,
+    "Kerala": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Ahaetulla sahyadrensis": {
+   "gbif_key": 10718013,
+   "match": "accepted",
+   "records": 13,
+   "states": {
+    "Karnataka": 7,
+    "Tamil Nadu": 4,
+    "Kerala": 2
+   },
+   "months": [
+    0,
+    2,
+    1,
+    0,
+    1,
+    0,
+    1,
+    3,
+    0,
+    1,
+    3,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 12,
+    "d04aa5ef-c604-457c-92e8-e8c9a88a1eef": 1
+   }
+  },
+  "Ahaetulla travancorica": {
+   "gbif_key": 10785162,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Tamil Nadu": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "d04aa5ef-c604-457c-92e8-e8c9a88a1eef": 1
+   }
+  },
+  "Amphiesma monticola": {
+   "gbif_key": 9487120,
+   "match": "same species, GBIF calls it Hebius monticola",
+   "records": 46,
+   "states": {
+    "Tamil Nadu": 11,
+    "Kerala": 10,
+    "Karnataka": 25
+   },
+   "months": [
+    1,
+    3,
+    1,
+    4,
+    3,
+    3,
+    2,
+    6,
+    1,
+    5,
+    2,
+    4
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 24,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 9,
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 3,
+    "7f6dd0f7-9ed4-49c0-bb71-b2a9c7fed9f1": 10
+   }
+  },
+  "Amphiesma stolatum": {
+   "gbif_key": 2458024,
+   "match": "accepted",
+   "records": 264,
+   "states": {
+    "Tamil Nadu": 27,
+    "Gujarat": 20,
+    "Kerala": 24,
+    "West Bengal": 26,
+    "Goa": 3,
+    "Karnataka": 42,
+    "Odisha": 2,
+    "Chhattisgarh": 16,
+    "Bihar": 2,
+    "Andhra Pradesh": 19,
+    "Maharashtra": 24,
+    "Jharkhand": 1,
+    "Telangana": 4,
+    "Puducherry": 3,
+    "Assam": 42,
+    "Madhya Pradesh": 5,
+    "Himachal Pradesh": 1,
+    "Uttarakhand": 2
+   },
+   "months": [
+    4,
+    4,
+    5,
+    13,
+    21,
+    21,
+    65,
+    39,
+    40,
+    27,
+    12,
+    6
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 154,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 7,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 39,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 5,
+    "65830355-6c6b-4cd0-81c6-71907543ba26": 2,
+    "2fa79c4d-749f-4ebc-92b2-7442a7b87d5a": 2,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 36,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 1,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 1,
+    "6ac3f774-d9fb-4796-b3e9-92bf6c81c084": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 8,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 4,
+    "64be02e0-0c64-11dd-84d1-b8a03c50a862": 2,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1
+   }
+  },
+  "Anguiculus dicaprioi": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Anguiculus rappii": {
+   "gbif_key": 2455217,
+   "match": "same species, GBIF calls it Liopeltis rappi (found as Ablabes rappii)",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Archelaphe bella": {
+   "gbif_key": 7704677,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Arunachal Pradesh": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Argyrophis bothriorhynchus": {
+   "gbif_key": 9350441,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Argyrophis diardii": {
+   "gbif_key": 9444799,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Assam": 3,
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "09c4287e-e6d5-4552-a07f-bff8a00833d8": 2
+   }
+  },
+  "Argyrophis oatesii": {
+   "gbif_key": 9427378,
+   "match": "accepted",
+   "records": 1,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Atretium schistosum": {
+   "gbif_key": 8955972,
+   "match": "accepted",
+   "records": 53,
+   "states": {
+    "Tamil Nadu": 26,
+    "Karnataka": 3,
+    "Andhra Pradesh": 7,
+    "Telangana": 3,
+    "Maharashtra": 2,
+    "West Bengal": 2
+   },
+   "months": [
+    8,
+    5,
+    2,
+    2,
+    0,
+    7,
+    3,
+    4,
+    1,
+    2,
+    12,
+    6
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 43,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 2,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1
+   }
+  },
+  "Boiga andamanensis": {
+   "gbif_key": 8077737,
+   "match": "accepted",
+   "records": 4,
+   "states": {},
+   "months": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4
+   }
+  },
+  "Boiga beddomei": {
+   "gbif_key": 2457896,
+   "match": "accepted",
+   "records": 17,
+   "states": {
+    "Maharashtra": 15,
+    "Karnataka": 1,
+    "Kerala": 1
+   },
+   "months": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    5,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 10,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 7
+   }
+  },
+  "Boiga ceylonensis": {
+   "gbif_key": 2457935,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Kerala": 1,
+    "Maharashtra": 2
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Boiga cyanea": {
+   "gbif_key": 2457838,
+   "match": "accepted",
+   "records": 10,
+   "states": {
+    "Mizoram": 1,
+    "Assam": 6,
+    "West Bengal": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    3,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 7
+   }
+  },
+  "Boiga cynodon": {
+   "gbif_key": 2457870,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Boiga dightoni": {
+   "gbif_key": 2457901,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Tamil Nadu": 3
+   },
+   "months": [
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3
+   }
+  },
+  "Boiga flaviviridis": {
+   "gbif_key": 8618734,
+   "match": "accepted",
+   "records": 13,
+   "states": {
+    "Karnataka": 13
+   },
+   "months": [
+    1,
+    1,
+    1,
+    0,
+    2,
+    0,
+    1,
+    0,
+    1,
+    3,
+    2,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 8,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5
+   }
+  },
+  "Boiga forsteni": {
+   "gbif_key": 2457904,
+   "match": "accepted",
+   "records": 23,
+   "states": {
+    "Maharashtra": 11,
+    "Andhra Pradesh": 1,
+    "Karnataka": 1,
+    "Himachal Pradesh": 3,
+    "Odisha": 2,
+    "Tamil Nadu": 1,
+    "Madhya Pradesh": 2,
+    "Uttarakhand": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    2,
+    3,
+    4,
+    3,
+    3,
+    0,
+    2,
+    3,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 9,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 8,
+    "65830355-6c6b-4cd0-81c6-71907543ba26": 1,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 3,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Boiga gocool": {
+   "gbif_key": 11179911,
+   "match": "accepted",
+   "records": 10,
+   "states": {
+    "Assam": 9,
+    "West Bengal": 1
+   },
+   "months": [
+    1,
+    0,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 5,
+    "09c4287e-e6d5-4552-a07f-bff8a00833d8": 1
+   }
+  },
+  "Boiga multifasciata": {
+   "gbif_key": 2457939,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Uttarakhand": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Boiga multomaculata": {
+   "gbif_key": 2457844,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Assam": 1,
+    "Manipur": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Boiga nuchalis": {
+   "gbif_key": 2457851,
+   "match": "accepted",
+   "records": 41,
+   "states": {
+    "Puducherry": 1,
+    "Karnataka": 29,
+    "Kerala": 8,
+    "Tamil Nadu": 3
+   },
+   "months": [
+    0,
+    4,
+    0,
+    3,
+    2,
+    7,
+    2,
+    7,
+    2,
+    3,
+    2,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 24,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 8,
+    "6ffd5230-62fe-4c49-922a-9fe3ccd0f77f": 8
+   }
+  },
+  "Boiga quincunciata": {
+   "gbif_key": 2457926,
+   "match": "accepted",
+   "records": 7,
+   "states": {
+    "Arunachal Pradesh": 2,
+    "West Bengal": 3,
+    "Assam": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    3,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5
+   }
+  },
+  "Boiga siamensis": {
+   "gbif_key": 2457876,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Odisha": 1,
+    "West Bengal": 3,
+    "Assam": 5
+   },
+   "months": [
+    1,
+    0,
+    1,
+    2,
+    3,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5
+   }
+  },
+  "Boiga stoliczkae": {
+   "gbif_key": 2457974,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Zhemgang": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Boiga thackerayi": {
+   "gbif_key": 10745188,
+   "match": "accepted",
+   "records": 33,
+   "states": {
+    "Kerala": 13,
+    "Karnataka": 7,
+    "Tamil Nadu": 13
+   },
+   "months": [
+    0,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    3,
+    1,
+    1,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 15,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "6ffd5230-62fe-4c49-922a-9fe3ccd0f77f": 17
+   }
+  },
+  "Boiga trigonata": {
+   "gbif_key": 2457853,
+   "match": "accepted",
+   "records": 63,
+   "states": {
+    "Andhra Pradesh": 11,
+    "Madhya Pradesh": 4,
+    "Karnataka": 6,
+    "Gujarat": 10,
+    "Maharashtra": 12,
+    "Telangana": 2,
+    "Uttar Pradesh": 1,
+    "Tamil Nadu": 8,
+    "Himachal Pradesh": 1,
+    "West Bengal": 1,
+    "Odisha": 1,
+    "Kerala": 2,
+    "Uttarakhand": 1,
+    "Chhattisgarh": 2,
+    "Puducherry": 1
+   },
+   "months": [
+    3,
+    4,
+    3,
+    2,
+    5,
+    6,
+    12,
+    3,
+    6,
+    8,
+    3,
+    6
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 31,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 5,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 16,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 6,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 1
+   }
+  },
+  "Boiga wallachi": {
+   "gbif_key": 2457946,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Andaman and Nicobar": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Boiga westermanni": {
+   "gbif_key": 11211166,
+   "match": "accepted",
+   "records": 16,
+   "states": {
+    "Maharashtra": 11,
+    "Madhya Pradesh": 4,
+    "Gujarat": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    6,
+    5,
+    1,
+    0,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 8,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 3,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2
+   }
+  },
+  "Bungarus andamanensis": {
+   "gbif_key": 5226825,
+   "match": "accepted",
+   "records": 15,
+   "states": {
+    "Andaman and Nicobar": 14
+   },
+   "months": [
+    0,
+    12,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 12,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Bungarus bungaroides": {
+   "gbif_key": 5226829,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Arunachal Pradesh": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3
+   }
+  },
+  "Bungarus caeruleus": {
+   "gbif_key": 9133009,
+   "match": "accepted",
+   "records": 248,
+   "states": {
+    "Kerala": 38,
+    "Chhattisgarh": 11,
+    "Tamil Nadu": 27,
+    "Andhra Pradesh": 26,
+    "Telangana": 8,
+    "Goa": 10,
+    "Bihar": 2,
+    "West Bengal": 20,
+    "Karnataka": 43,
+    "Maharashtra": 39,
+    "Gujarat": 7,
+    "Himachal Pradesh": 2,
+    "Haryana": 2,
+    "Uttarakhand": 2,
+    "Uttar Pradesh": 5,
+    "Madhya Pradesh": 4,
+    "Odisha": 1,
+    "Assam": 1
+   },
+   "months": [
+    13,
+    10,
+    4,
+    6,
+    31,
+    39,
+    32,
+    21,
+    30,
+    21,
+    20,
+    20
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 94,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 14,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 77,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 2,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 26,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 11,
+    "65830355-6c6b-4cd0-81c6-71907543ba26": 1,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 3,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 2,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 4,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 2,
+    "09c4287e-e6d5-4552-a07f-bff8a00833d8": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 11
+   }
+  },
+  "Bungarus fasciatus": {
+   "gbif_key": 5226830,
+   "match": "accepted",
+   "records": 40,
+   "states": {
+    "Odisha": 2,
+    "Assam": 21,
+    "Madhya Pradesh": 1,
+    "West Bengal": 10,
+    "Karnataka": 1,
+    "Maharashtra": 1,
+    "Mizoram": 3,
+    "Tripura": 1
+   },
+   "months": [
+    1,
+    1,
+    2,
+    3,
+    0,
+    2,
+    5,
+    7,
+    6,
+    4,
+    5,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 9,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 3,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 3,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 12,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 8,
+    "78f98484-a7ef-4e6c-8b51-7464f1209591": 5
+   }
+  },
+  "Bungarus lividus": {
+   "gbif_key": 5226809,
+   "match": "accepted",
+   "records": 7,
+   "states": {
+    "West Bengal": 7
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    3,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 7
+   }
+  },
+  "Bungarus niger": {
+   "gbif_key": 5226819,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Mizoram": 3,
+    "Arunachal Pradesh": 2,
+    "Assam": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 5,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Bungarus sindanus": {
+   "gbif_key": 5226822,
+   "match": "accepted",
+   "records": 10,
+   "states": {
+    "Karnataka": 5,
+    "Maharashtra": 5
+   },
+   "months": [
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 9,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 1
+   }
+  },
+  "Bungarus suzhenae": {
+   "gbif_key": 11181410,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Bungarus walli": {
+   "gbif_key": 10665719,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "West Bengal": 5
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4
+   }
+  },
+  "Calamaria pavimentata": {
+   "gbif_key": 5222926,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Mizoram": 1,
+    "Meghalaya": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Calliophis beddomei": {
+   "gbif_key": 5227077,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Calliophis bibroni": {
+   "gbif_key": 5227108,
+   "match": "accepted",
+   "records": 17,
+   "states": {
+    "Kerala": 9,
+    "Karnataka": 8
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    4,
+    2,
+    1,
+    2,
+    1,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 8,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 8,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Calliophis castoe": {
+   "gbif_key": 7479608,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Maharashtra": 1,
+    "Goa": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Calliophis melanurus": {
+   "gbif_key": 5227069,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Kerala": 3,
+    "Maharashtra": 3,
+    "Telangana": 1,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 1
+   }
+  },
+  "Calliophis nigrescens": {
+   "gbif_key": 5227092,
+   "match": "accepted",
+   "records": 52,
+   "states": {
+    "Tamil Nadu": 19,
+    "Karnataka": 20,
+    "Kerala": 9,
+    "Maharashtra": 3,
+    "Goa": 1
+   },
+   "months": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    4,
+    14,
+    5,
+    10,
+    4,
+    4,
+    7
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 31,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 17,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Cantoria violacea": {
+   "gbif_key": 5223091,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Cerberus rynchops": {
+   "gbif_key": 9388716,
+   "match": "accepted",
+   "records": 38,
+   "states": {
+    "Maharashtra": 4,
+    "Andhra Pradesh": 3,
+    "Andaman and Nicobar": 12,
+    "Puducherry": 1,
+    "Tamil Nadu": 5,
+    "Kerala": 3,
+    "West Bengal": 3,
+    "Odisha": 2
+   },
+   "months": [
+    7,
+    3,
+    3,
+    4,
+    5,
+    4,
+    0,
+    1,
+    0,
+    0,
+    6,
+    4
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 18,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 11,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 3,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 4,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Cerberus schneiderii": {
+   "gbif_key": 7682962,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Chrysopelea ornata": {
+   "gbif_key": 9022569,
+   "match": "accepted",
+   "records": 54,
+   "states": {
+    "Kerala": 3,
+    "Assam": 24,
+    "Tamil Nadu": 9,
+    "Tripura": 1,
+    "West Bengal": 3,
+    "Karnataka": 7,
+    "Goa": 3,
+    "Mizoram": 1,
+    "Nagaland": 1,
+    "Zhemgang": 1
+   },
+   "months": [
+    3,
+    1,
+    2,
+    3,
+    2,
+    8,
+    4,
+    5,
+    8,
+    5,
+    9,
+    3
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 9,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 23,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 17,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "4b286126-5658-44ac-b958-cc8fc0f511e1": 1,
+    "4c627c3e-5c70-4874-9c03-e8de46e4a9c3": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Chrysopelea paradisi": {
+   "gbif_key": 2457115,
+   "match": "accepted",
+   "records": 1,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Chrysopelea taprobanica": {
+   "gbif_key": 2457114,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Andhra Pradesh": 2
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2
+   }
+  },
+  "Coelognathus flavolineatus": {
+   "gbif_key": 5224323,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Andaman and Nicobar": 2
+   },
+   "months": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Coelognathus helena": {
+   "gbif_key": 5224312,
+   "match": "accepted",
+   "records": 267,
+   "states": {
+    "Andhra Pradesh": 21,
+    "Kerala": 39,
+    "Tamil Nadu": 60,
+    "Karnataka": 62,
+    "Rajasthan": 1,
+    "Uttarakhand": 2,
+    "Gujarat": 15,
+    "Goa": 1,
+    "Telangana": 4,
+    "Maharashtra": 49,
+    "Himachal Pradesh": 1,
+    "Madhya Pradesh": 8,
+    "Assam": 1,
+    "Chhattisgarh": 1,
+    "Odisha": 1
+   },
+   "months": [
+    18,
+    13,
+    11,
+    7,
+    11,
+    22,
+    41,
+    34,
+    32,
+    27,
+    30,
+    16
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 154,
+    "c913b575-ea3a-4748-9de1-c49979b4af06": 1,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 31,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 42,
+    "c24ce145-dc9a-4318-a222-83be982b2e3f": 1,
+    "192a85e0-c8a3-4872-a678-7260fceb8b23": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 12,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 4,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 2,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 3,
+    "4b286126-5658-44ac-b958-cc8fc0f511e1": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 8,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 5,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1,
+    "bbae6ccc-af83-4866-bed0-498b9adacbbe": 1
+   }
+  },
+  "Coelognathus radiatus": {
+   "gbif_key": 5224321,
+   "match": "accepted",
+   "records": 41,
+   "states": {
+    "Assam": 34,
+    "Uttarakhand": 2,
+    "Odisha": 1,
+    "Arunachal Pradesh": 1,
+    "West Bengal": 2,
+    "Mizoram": 1
+   },
+   "months": [
+    2,
+    0,
+    3,
+    6,
+    7,
+    3,
+    0,
+    7,
+    4,
+    5,
+    4,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 11,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 9,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 21
+   }
+  },
+  "Craspedocephalus anamallensis": {
+   "gbif_key": 11461362,
+   "match": "accepted",
+   "records": 56,
+   "states": {
+    "Tamil Nadu": 29,
+    "Kerala": 27
+   },
+   "months": [
+    1,
+    2,
+    2,
+    2,
+    4,
+    6,
+    4,
+    3,
+    7,
+    14,
+    5,
+    6
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 56
+   }
+  },
+  "Craspedocephalus gramineus": {
+   "gbif_key": 8425029,
+   "match": "accepted",
+   "records": 114,
+   "states": {
+    "Maharashtra": 54,
+    "Andhra Pradesh": 2,
+    "Odisha": 4,
+    "Karnataka": 38,
+    "Gujarat": 1,
+    "Goa": 2,
+    "Jharkhand": 1,
+    "Tamil Nadu": 9,
+    "Chhattisgarh": 2,
+    "Madhya Pradesh": 1
+   },
+   "months": [
+    7,
+    1,
+    3,
+    5,
+    3,
+    25,
+    18,
+    14,
+    7,
+    12,
+    10,
+    8
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 73,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 37,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 2,
+    "2fa79c4d-749f-4ebc-92b2-7442a7b87d5a": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Craspedocephalus macrolepis": {
+   "gbif_key": 11910812,
+   "match": "accepted",
+   "records": 45,
+   "states": {
+    "Kerala": 26,
+    "Tamil Nadu": 19
+   },
+   "months": [
+    1,
+    1,
+    0,
+    2,
+    3,
+    4,
+    7,
+    6,
+    6,
+    10,
+    4,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 31,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 11
+   }
+  },
+  "Craspedocephalus malabaricus": {
+   "gbif_key": 9370234,
+   "match": "accepted",
+   "records": 302,
+   "states": {
+    "Karnataka": 203,
+    "Maharashtra": 41,
+    "Kerala": 47,
+    "Goa": 4,
+    "Tamil Nadu": 6
+   },
+   "months": [
+    10,
+    9,
+    11,
+    18,
+    29,
+    31,
+    38,
+    39,
+    24,
+    36,
+    25,
+    20
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 161,
+    "5118b71e-6eb2-45c7-a52d-a4d61a5b9dc0": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 121,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 3,
+    "7f6dd0f7-9ed4-49c0-bb71-b2a9c7fed9f1": 11,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 3
+   }
+  },
+  "Craspedocephalus occidentalis": {
+   "gbif_key": 11605961,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Craspedocephalus peltopelor": {
+   "gbif_key": 11802827,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Kerala": 1,
+    "Tamil Nadu": 2
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3
+   }
+  },
+  "Craspedocephalus strigatus": {
+   "gbif_key": 11794573,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Craspedocephalus travancoricus": {
+   "gbif_key": 11664115,
+   "match": "accepted",
+   "records": 22,
+   "states": {
+    "Kerala": 9,
+    "Tamil Nadu": 13
+   },
+   "months": [
+    2,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    3,
+    6,
+    7,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 22
+   }
+  },
+  "Daboia russelii": {
+   "gbif_key": 8602156,
+   "match": "accepted",
+   "records": 349,
+   "states": {
+    "Andhra Pradesh": 21,
+    "Kerala": 48,
+    "Goa": 6,
+    "Karnataka": 115,
+    "Telangana": 9,
+    "Maharashtra": 66,
+    "Himachal Pradesh": 1,
+    "Odisha": 4,
+    "Tamil Nadu": 38,
+    "Uttarakhand": 4,
+    "Puducherry": 3,
+    "Uttar Pradesh": 3,
+    "West Bengal": 10,
+    "Madhya Pradesh": 3,
+    "Gujarat": 8,
+    "Chhattisgarh": 6,
+    "Rajasthan": 2
+   },
+   "months": [
+    37,
+    16,
+    9,
+    19,
+    26,
+    50,
+    28,
+    34,
+    23,
+    22,
+    47,
+    33
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 208,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 22,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 69,
+    "65830355-6c6b-4cd0-81c6-71907543ba26": 1,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 14,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 12,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 3,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 5,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 3,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 8,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1,
+    "bbae6ccc-af83-4866-bed0-498b9adacbbe": 1
+   }
+  },
+  "Dendrelaphis andamanensis": {
+   "gbif_key": 8306488,
+   "match": "accepted",
+   "records": 12,
+   "states": {
+    "Andaman and Nicobar": 10
+   },
+   "months": [
+    2,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 7,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5
+   }
+  },
+  "Dendrelaphis ashoki": {
+   "gbif_key": 8159890,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Tamil Nadu": 3,
+    "Karnataka": 4,
+    "Kerala": 2
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 1
+   }
+  },
+  "Dendrelaphis bifrenalis": {
+   "gbif_key": 2459316,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Andhra Pradesh": 1,
+    "Tamil Nadu": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 2
+   }
+  },
+  "Dendrelaphis biloreatus": {
+   "gbif_key": 2459342,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Mizoram": 4
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "e9401b21-18de-496e-8cdd-58d8252cba54": 3,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Dendrelaphis caudolineolatus": {
+   "gbif_key": 2459289,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Dendrelaphis chairecacos": {
+   "gbif_key": 8019087,
+   "match": "accepted",
+   "records": 23,
+   "states": {
+    "Maharashtra": 4,
+    "Kerala": 13,
+    "Goa": 1,
+    "Tamil Nadu": 2,
+    "Karnataka": 2
+   },
+   "months": [
+    2,
+    3,
+    3,
+    1,
+    0,
+    1,
+    0,
+    7,
+    2,
+    1,
+    0,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 19,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2
+   }
+  },
+  "Dendrelaphis cyanochloris": {
+   "gbif_key": 2459354,
+   "match": "accepted",
+   "records": 26,
+   "states": {
+    "Arunachal Pradesh": 3,
+    "Assam": 14,
+    "Mizoram": 8
+   },
+   "months": [
+    0,
+    1,
+    3,
+    2,
+    2,
+    2,
+    7,
+    5,
+    0,
+    3,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 14,
+    "e9401b21-18de-496e-8cdd-58d8252cba54": 8,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Dendrelaphis girii": {
+   "gbif_key": 8349901,
+   "match": "accepted",
+   "records": 17,
+   "states": {
+    "Kerala": 12,
+    "Karnataka": 3,
+    "Maharashtra": 1,
+    "Goa": 1
+   },
+   "months": [
+    1,
+    0,
+    0,
+    4,
+    1,
+    1,
+    3,
+    5,
+    1,
+    0,
+    0,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 14,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3
+   }
+  },
+  "Dendrelaphis grandoculis": {
+   "gbif_key": 2459359,
+   "match": "accepted",
+   "records": 19,
+   "states": {
+    "Karnataka": 11,
+    "Tamil Nadu": 3,
+    "Kerala": 5
+   },
+   "months": [
+    2,
+    0,
+    0,
+    3,
+    1,
+    0,
+    2,
+    3,
+    1,
+    2,
+    3,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 14,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5
+   }
+  },
+  "Dendrelaphis humayuni": {
+   "gbif_key": 2459288,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Andaman and Nicobar": 4
+   },
+   "months": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Dendrelaphis pictus": {
+   "gbif_key": 2459346,
+   "match": "accepted",
+   "records": 83,
+   "states": {
+    "Assam": 74,
+    "West Bengal": 2,
+    "Mizoram": 5,
+    "Madhya Pradesh": 2
+   },
+   "months": [
+    0,
+    2,
+    6,
+    4,
+    9,
+    6,
+    6,
+    6,
+    9,
+    16,
+    16,
+    1
+   ],
+   "datasets": {
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 66,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 10,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 3,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 4
+   }
+  },
+  "Dendrelaphis proarchos": {
+   "gbif_key": 8852871,
+   "match": "accepted",
+   "records": 23,
+   "states": {
+    "Mizoram": 21,
+    "Gujarat": 1,
+    "Tripura": 1
+   },
+   "months": [
+    0,
+    0,
+    2,
+    0,
+    4,
+    3,
+    3,
+    5,
+    1,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "e9401b21-18de-496e-8cdd-58d8252cba54": 21,
+    "2797ea12-44b6-4543-9971-b3b698c72fe5": 1,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Dendrelaphis tristis": {
+   "gbif_key": 2459373,
+   "match": "accepted",
+   "records": 155,
+   "states": {
+    "Odisha": 5,
+    "Telangana": 9,
+    "Andhra Pradesh": 15,
+    "Gujarat": 3,
+    "Tamil Nadu": 43,
+    "Maharashtra": 15,
+    "Madhya Pradesh": 3,
+    "Karnataka": 28,
+    "Goa": 3,
+    "Uttarakhand": 5,
+    "Kerala": 8,
+    "West Bengal": 6,
+    "Haryana": 2,
+    "Rajasthan": 2,
+    "Chhattisgarh": 1
+   },
+   "months": [
+    9,
+    16,
+    9,
+    6,
+    6,
+    7,
+    18,
+    17,
+    18,
+    14,
+    17,
+    13
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 81,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 16,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 39,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 9,
+    "6ac3f774-d9fb-4796-b3e9-92bf6c81c084": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1,
+    "aad97542-a068-449d-adb3-a8e937f64cb4": 1,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 1,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1
+   }
+  },
+  "Dieurostus dussumieri": {
+   "gbif_key": 8287222,
+   "match": "accepted",
+   "records": 11,
+   "states": {
+    "Kerala": 11
+   },
+   "months": [
+    1,
+    2,
+    1,
+    1,
+    0,
+    2,
+    1,
+    1,
+    0,
+    0,
+    0,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 10,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Dinodon fasciatus": {
+   "gbif_key": 5222796,
+   "match": "accepted (found as Lycodon fasciatus)",
+   "records": 2,
+   "states": {
+    "Arunachal Pradesh": 1,
+    "Mizoram": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Dinodon gammiei": {
+   "gbif_key": 5223679,
+   "match": "same species, GBIF calls it Lycodon gammiei",
+   "records": 1,
+   "states": {
+    "Arunachal Pradesh": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Dinodon septentrionalis": {
+   "gbif_key": 5223681,
+   "match": "same species, GBIF calls it Lycodon septentrionalis",
+   "records": 10,
+   "states": {
+    "Meghalaya": 1,
+    "Arunachal Pradesh": 9
+   },
+   "months": [
+    0,
+    1,
+    0,
+    0,
+    7,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 9,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Dinodon subcinctus": {
+   "gbif_key": 5222791,
+   "match": "accepted (found as Lycodon subcinctus)",
+   "records": 2,
+   "states": {
+    "Andaman and Nicobar": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Dryocalamus nympha": {
+   "gbif_key": 5224551,
+   "match": "same species, GBIF calls it Lycodon nympha",
+   "records": 9,
+   "states": {
+    "Tamil Nadu": 6,
+    "Kerala": 1,
+    "Karnataka": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    0,
+    2,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 5,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4
+   }
+  },
+  "Echis carinatus": {
+   "gbif_key": 2443876,
+   "match": "accepted",
+   "records": 191,
+   "states": {
+    "Maharashtra": 40,
+    "Tamil Nadu": 47,
+    "Madhya Pradesh": 2,
+    "Goa": 14,
+    "Andhra Pradesh": 19,
+    "Gujarat": 25,
+    "Karnataka": 32,
+    "Rajasthan": 6,
+    "Haryana": 2,
+    "Puducherry": 1,
+    "Kerala": 2,
+    "Chhattisgarh": 1
+   },
+   "months": [
+    15,
+    31,
+    5,
+    4,
+    10,
+    15,
+    23,
+    18,
+    24,
+    16,
+    12,
+    16
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 107,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 47,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 5,
+    "65830355-6c6b-4cd0-81c6-71907543ba26": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 21,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 3,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 3,
+    "8c834f97-c5df-4280-9623-86594979f91a": 1
+   }
+  },
+  "Elaphe cantoris": {
+   "gbif_key": 2455518,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Arunachal Pradesh": 5,
+    "Manipur": 1,
+    "West Bengal": 1,
+    "Sikkim": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 5,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3
+   }
+  },
+  "Elaphe hodgsonii": {
+   "gbif_key": 2455516,
+   "match": "accepted",
+   "records": 7,
+   "states": {
+    "Himachal Pradesh": 5,
+    "Uttarakhand": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    4,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 7
+   }
+  },
+  "Elaphe taeniura": {
+   "gbif_key": 8889878,
+   "match": "accepted",
+   "records": 6,
+   "states": {
+    "Arunachal Pradesh": 4,
+    "Manipur": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Enhydris enhydris": {
+   "gbif_key": 5224383,
+   "match": "accepted",
+   "records": 15,
+   "states": {
+    "Odisha": 1,
+    "West Bengal": 7,
+    "Assam": 6,
+    "Uttar Pradesh": 1
+   },
+   "months": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    3,
+    2,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "1e97f5cd-04bb-4526-8c84-282a45b6a372": 1,
+    "c980f5fd-86f1-40f2-8f20-4ce31eb73cd9": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 6,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1,
+    "7e380070-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Eryx conicus": {
+   "gbif_key": 5225641,
+   "match": "accepted",
+   "records": 118,
+   "states": {
+    "Andhra Pradesh": 14,
+    "Kerala": 19,
+    "Tamil Nadu": 21,
+    "Karnataka": 11,
+    "Telangana": 5,
+    "Odisha": 4,
+    "West Bengal": 3,
+    "Maharashtra": 13,
+    "Uttar Pradesh": 2,
+    "Madhya Pradesh": 4,
+    "Rajasthan": 2,
+    "Gujarat": 5,
+    "Bihar": 4,
+    "Andaman and Nicobar": 1,
+    "Chhattisgarh": 6
+   },
+   "months": [
+    10,
+    10,
+    6,
+    14,
+    10,
+    9,
+    11,
+    6,
+    7,
+    9,
+    9,
+    15
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 66,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 40,
+    "65830355-6c6b-4cd0-81c6-71907543ba26": 2,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 2,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 5
+   }
+  },
+  "Eryx johnii": {
+   "gbif_key": 5225729,
+   "match": "accepted",
+   "records": 81,
+   "states": {
+    "Andhra Pradesh": 12,
+    "Tamil Nadu": 17,
+    "Gujarat": 9,
+    "Rajasthan": 10,
+    "Telangana": 3,
+    "Uttar Pradesh": 9,
+    "Maharashtra": 9,
+    "Madhya Pradesh": 4,
+    "Karnataka": 5,
+    "Kerala": 2,
+    "Uttarakhand": 1
+   },
+   "months": [
+    3,
+    7,
+    3,
+    4,
+    7,
+    7,
+    9,
+    8,
+    7,
+    6,
+    7,
+    11
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 45,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 3,
+    "c24ce145-dc9a-4318-a222-83be982b2e3f": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 18,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 6,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 7,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Eryx whitakeri": {
+   "gbif_key": 5225727,
+   "match": "accepted",
+   "records": 22,
+   "states": {
+    "Goa": 9,
+    "Karnataka": 7,
+    "Kerala": 1
+   },
+   "months": [
+    3,
+    0,
+    3,
+    8,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    2,
+    3
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 18,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4
+   }
+  },
+  "Euprepiophis mandarinus": {
+   "gbif_key": 2458545,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Mizoram": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Ferania sieboldii": {
+   "gbif_key": 2458856,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Uttarakhand": 1,
+    "Uttar Pradesh": 1,
+    "West Bengal": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4
+   }
+  },
+  "Fordonia leucobalia": {
+   "gbif_key": 5223392,
+   "match": "accepted",
+   "records": 1,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Fowlea flavipunctata": {
+   "gbif_key": 11204069,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Fowlea piscator": {
+   "gbif_key": 2454880,
+   "match": "accepted",
+   "records": 779,
+   "states": {
+    "Haryana": 5,
+    "Tamil Nadu": 62,
+    "Goa": 15,
+    "Kerala": 149,
+    "Rajasthan": 23,
+    "Andhra Pradesh": 37,
+    "Telangana": 20,
+    "Chhattisgarh": 14,
+    "Karnataka": 204,
+    "Gujarat": 20,
+    "Maharashtra": 52,
+    "Assam": 84,
+    "Arunachal Pradesh": 3,
+    "Bihar": 6,
+    "West Bengal": 27,
+    "Madhya Pradesh": 14,
+    "Puducherry": 4,
+    "Odisha": 3,
+    "Uttar Pradesh": 16,
+    "Uttarakhand": 9,
+    "Punjab": 1,
+    "Manipur": 2,
+    "Jharkhand": 1,
+    "Himachal Pradesh": 2,
+    "Tripura": 1,
+    "Meghalaya": 1
+   },
+   "months": [
+    44,
+    41,
+    35,
+    48,
+    75,
+    78,
+    84,
+    65,
+    73,
+    92,
+    76,
+    63
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 537,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 20,
+    "1e97f5cd-04bb-4526-8c84-282a45b6a372": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 133,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 4,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 65,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 5,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 2,
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 2,
+    "aad97542-a068-449d-adb3-a8e937f64cb4": 4,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 2,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1,
+    "bbae6ccc-af83-4866-bed0-498b9adacbbe": 1
+   }
+  },
+  "Fowlea sanctijohannis": {
+   "gbif_key": 11174859,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Fowlea schnurrenbergeri": {
+   "gbif_key": 11164215,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "West Bengal": 3
+   },
+   "months": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3
+   }
+  },
+  "Fowlea tytleri": {
+   "gbif_key": 11112160,
+   "match": "accepted",
+   "records": 22,
+   "states": {
+    "Andaman and Nicobar": 21
+   },
+   "months": [
+    0,
+    3,
+    1,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    9
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 10,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 12
+   }
+  },
+  "Gerarda prevostiana": {
+   "gbif_key": 2457717,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "West Bengal": 2,
+    "Maharashtra": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Gerrhopilus andamanensis": {
+   "gbif_key": 8312029,
+   "match": "accepted",
+   "records": 1,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Gerrhopilus beddomii": {
+   "gbif_key": 8237696,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Gerrhopilus oligolepis": {
+   "gbif_key": 7793471,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Gerrhopilus thurstoni": {
+   "gbif_key": 9365959,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Gerrhopilus tindalli": {
+   "gbif_key": 7512013,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Gloydius chambensis": {
+   "gbif_key": 12189276,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Himachal Pradesh": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d715974a-e5cd-44e4-9b0f-9c7258a6b2f8": 1,
+    "09a16018-0bd4-4559-8810-31c3fc4de7a0": 1
+   }
+  },
+  "Gloydius himalayanus": {
+   "gbif_key": 2444570,
+   "match": "accepted",
+   "records": 21,
+   "states": {
+    "Uttarakhand": 15,
+    "Himachal Pradesh": 6
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    2,
+    6,
+    5,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 18,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3
+   }
+  },
+  "Gongylosoma calamaria": {
+   "gbif_key": 2455194,
+   "match": "same species, GBIF calls it Liopeltis calamaria (found as Cyclophis calamaria)",
+   "records": 6,
+   "states": {
+    "Tamil Nadu": 4,
+    "Maharashtra": 1,
+    "Karnataka": 1
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 4,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Gongylosoma frenata": {
+   "gbif_key": 2455220,
+   "match": "same species, GBIF calls it Liopeltis frenata (found as Cyclophis frenatus)",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Gongylosoma nicobariensis": {
+   "gbif_key": 2452534,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Gongylosoma scriptum": {
+   "gbif_key": 9533802,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Mizoram": 1
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Gonyosoma frenatum": {
+   "gbif_key": 2456127,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Arunachal Pradesh": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2
+   }
+  },
+  "Gonyosoma oxycephalum": {
+   "gbif_key": 2456135,
+   "match": "accepted",
+   "records": 1,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Gonyosoma prasinum": {
+   "gbif_key": 2456122,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Manipur": 1,
+    "Arunachal Pradesh": 1,
+    "Goa": 1,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "6ac3f774-d9fb-4796-b3e9-92bf6c81c084": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1
+   }
+  },
+  "Grypotyphlops acutus": {
+   "gbif_key": 2471635,
+   "match": "accepted",
+   "records": 31,
+   "states": {
+    "Kerala": 9,
+    "Puducherry": 1,
+    "Maharashtra": 5,
+    "Karnataka": 4,
+    "Tamil Nadu": 1,
+    "Gujarat": 2,
+    "Goa": 3,
+    "Chhattisgarh": 5
+   },
+   "months": [
+    1,
+    0,
+    1,
+    1,
+    5,
+    7,
+    3,
+    2,
+    1,
+    2,
+    1,
+    7
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 19,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 1,
+    "aad97542-a068-449d-adb3-a8e937f64cb4": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 5
+   }
+  },
+  "Hebius clerki": {
+   "gbif_key": 9404737,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Arunachal Pradesh": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4
+   }
+  },
+  "Hebius khasiensis": {
+   "gbif_key": 11164055,
+   "match": "accepted",
+   "records": 10,
+   "states": {
+    "Mizoram": 1,
+    "Arunachal Pradesh": 1,
+    "Meghalaya": 8
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "3be3c099-b3f9-4e76-a6dd-3d153df3db52": 8
+   }
+  },
+  "Hebius lacrima": {
+   "gbif_key": 10313083,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Arunachal Pradesh": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "6de65293-38cf-4b21-9a93-dacb22d1300d": 1
+   }
+  },
+  "Hebius modestus": {
+   "gbif_key": 9424185,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hebius parallelus": {
+   "gbif_key": 9583986,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Assam": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1
+   }
+  },
+  "Hebius taronensis": {
+   "gbif_key": 10840906,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hebius venningi": {
+   "gbif_key": 9526267,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Herpetoreas murlen": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Herpetoreas pealii": {
+   "gbif_key": 11206615,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Herpetoreas platyceps": {
+   "gbif_key": 9283534,
+   "match": "accepted",
+   "records": 15,
+   "states": {
+    "Uttarakhand": 8,
+    "Sikkim": 2,
+    "Himachal Pradesh": 3,
+    "West Bengal": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    4,
+    0,
+    1,
+    3,
+    0,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 8,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5,
+    "861d3d64-f762-11e1-a439-00145eb45e9a": 2
+   }
+  },
+  "Herpetoreas sieboldii": {
+   "gbif_key": 2458004,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Herpetoreas xenura": {
+   "gbif_key": 11174413,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Mizoram": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Homalopsis buccata": {
+   "gbif_key": 8885291,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Homalopsis hardwickii": {
+   "gbif_key": 7876466,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis caerulescens": {
+   "gbif_key": 4351385,
+   "match": "accepted",
+   "records": 26,
+   "states": {
+    "Tamil Nadu": 25,
+    "Uttar Pradesh": 1
+   },
+   "months": [
+    1,
+    0,
+    0,
+    25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8c834f97-c5df-4280-9623-86594979f91a": 25,
+    "aad97542-a068-449d-adb3-a8e937f64cb4": 1
+   }
+  },
+  "Hydrophis curtus": {
+   "gbif_key": 7606013,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Goa": 1,
+    "Tamil Nadu": 4
+   },
+   "months": [
+    0,
+    1,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 1,
+    "8c834f97-c5df-4280-9623-86594979f91a": 4
+   }
+  },
+  "Hydrophis cyanocinctus": {
+   "gbif_key": 5960375,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Kerala": 1,
+    "Uttar Pradesh": 1,
+    "Maharashtra": 5
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "aad97542-a068-449d-adb3-a8e937f64cb4": 1,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 5
+   }
+  },
+  "Hydrophis fasciatus": {
+   "gbif_key": 2449716,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Tamil Nadu": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8c834f97-c5df-4280-9623-86594979f91a": 2
+   }
+  },
+  "Hydrophis hardwickii": {
+   "gbif_key": 9716608,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis jerdonii": {
+   "gbif_key": 8210242,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Tamil Nadu": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8c834f97-c5df-4280-9623-86594979f91a": 2
+   }
+  },
+  "Hydrophis lapemoides": {
+   "gbif_key": 5960346,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis mamillaris": {
+   "gbif_key": 5960426,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis melanocephalus": {
+   "gbif_key": 5960356,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis nigrocinctus": {
+   "gbif_key": 2449915,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Tamil Nadu": 1
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Hydrophis obscurus": {
+   "gbif_key": 5960363,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Odisha": 2
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Hydrophis ornatus": {
+   "gbif_key": 5789639,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis platurus": {
+   "gbif_key": 7674056,
+   "match": "accepted",
+   "records": 6,
+   "states": {
+    "Maharashtra": 1,
+    "Goa": 1,
+    "Tamil Nadu": 4
+   },
+   "months": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 3,
+    "dce8feb0-6c89-11de-8225-b8a03c50a862": 1
+   }
+  },
+  "Hydrophis schistosus": {
+   "gbif_key": 2449478,
+   "match": "accepted",
+   "records": 34,
+   "states": {
+    "Kerala": 5,
+    "Maharashtra": 8,
+    "Goa": 2,
+    "Tamil Nadu": 5
+   },
+   "months": [
+    4,
+    3,
+    4,
+    6,
+    2,
+    0,
+    0,
+    3,
+    1,
+    4,
+    4,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 20,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 5,
+    "8c834f97-c5df-4280-9623-86594979f91a": 3,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Hydrophis spiralis": {
+   "gbif_key": 5960401,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis stokesii": {
+   "gbif_key": 7460976,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis stricticollis": {
+   "gbif_key": 5960377,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hydrophis viperinus": {
+   "gbif_key": 7999524,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Hypnale hypnale": {
+   "gbif_key": 2443917,
+   "match": "accepted",
+   "records": 169,
+   "states": {
+    "Tamil Nadu": 46,
+    "Puducherry": 1,
+    "Karnataka": 52,
+    "Goa": 15,
+    "Kerala": 54,
+    "Maharashtra": 1
+   },
+   "months": [
+    4,
+    7,
+    5,
+    12,
+    20,
+    14,
+    21,
+    15,
+    23,
+    32,
+    10,
+    4
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 108,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 48,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 9,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1,
+    "7e380070-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Hypsiscopus plumbeus": {
+   "gbif_key": 9542943,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Andaman and Nicobar": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Indotyphlops braminus": {
+   "gbif_key": 9357542,
+   "match": "accepted",
+   "records": 170,
+   "states": {
+    "Kerala": 29,
+    "Tamil Nadu": 13,
+    "Karnataka": 70,
+    "Maharashtra": 12,
+    "Uttar Pradesh": 5,
+    "NCT of Delhi": 2,
+    "Andhra Pradesh": 10,
+    "Telangana": 4,
+    "Rajasthan": 2,
+    "Bihar": 1,
+    "Assam": 7,
+    "Tripura": 1,
+    "West Bengal": 6,
+    "Haryana": 1,
+    "Gujarat": 2,
+    "Odisha": 3,
+    "Chhattisgarh": 1,
+    "Madhya Pradesh": 1
+   },
+   "months": [
+    11,
+    3,
+    8,
+    5,
+    15,
+    25,
+    23,
+    27,
+    21,
+    11,
+    9,
+    7
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 137,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 13,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 2,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 7,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 3,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 1,
+    "09c4287e-e6d5-4552-a07f-bff8a00833d8": 3,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1
+   }
+  },
+  "Indotyphlops fletcheri": {
+   "gbif_key": 9249995,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Indotyphlops jerdoni": {
+   "gbif_key": 9320380,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "7e380070-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Indotyphlops loveridgei": {
+   "gbif_key": 9557676,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Indotyphlops meszoelyi": {
+   "gbif_key": 9364854,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Indotyphlops pammeces": {
+   "gbif_key": 9546747,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Tamil Nadu": 1
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Indotyphlops tenuicollis": {
+   "gbif_key": 9260188,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Laticauda colubrina": {
+   "gbif_key": 8374394,
+   "match": "accepted",
+   "records": 15,
+   "states": {
+    "Andaman and Nicobar": 10,
+    "Telangana": 1
+   },
+   "months": [
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    2,
+    4
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 9,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 2,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1,
+    "7c93d290-6c8b-11de-8226-b8a03c50a862": 1
+   }
+  },
+  "Laticauda laticaudata": {
+   "gbif_key": 5222167,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Andaman and Nicobar": 3
+   },
+   "months": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Liopeltis stoliczkae": {
+   "gbif_key": 2455215,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Mizoram": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Lycodon aulicus": {
+   "gbif_key": 8641010,
+   "match": "accepted",
+   "records": 181,
+   "states": {
+    "Andhra Pradesh": 7,
+    "Tamil Nadu": 16,
+    "Maharashtra": 31,
+    "Karnataka": 29,
+    "West Bengal": 10,
+    "Kerala": 23,
+    "Goa": 2,
+    "Rajasthan": 3,
+    "Assam": 17,
+    "Uttar Pradesh": 6,
+    "Gujarat": 18,
+    "Telangana": 1,
+    "Haryana": 2,
+    "Chhattisgarh": 7,
+    "Uttarakhand": 1,
+    "Madhya Pradesh": 7,
+    "Bihar": 1
+   },
+   "months": [
+    15,
+    10,
+    11,
+    8,
+    11,
+    20,
+    19,
+    18,
+    21,
+    18,
+    14,
+    13
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 112,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 10,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 30,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 5,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 5,
+    "2fa79c4d-749f-4ebc-92b2-7442a7b87d5a": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 5,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 3,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 2,
+    "09c4287e-e6d5-4552-a07f-bff8a00833d8": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 4,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1
+   }
+  },
+  "Lycodon bicolor": {
+   "gbif_key": null,
+   "match": "GBIF treats it as synonym of Lycodon striatus"
+  },
+  "Lycodon capucinus": {
+   "gbif_key": 5222820,
+   "match": "accepted",
+   "records": 10,
+   "states": {
+    "Gujarat": 1,
+    "Kerala": 1,
+    "Tamil Nadu": 1,
+    "Chhattisgarh": 3,
+    "Andaman and Nicobar": 2,
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3
+   ],
+   "datasets": {
+    "c24ce145-dc9a-4318-a222-83be982b2e3f": 1,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 5,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 2,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Lycodon deccanensis": {
+   "gbif_key": 11191050,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Lycodon fasciolatus": {
+   "gbif_key": 11753893,
+   "match": "accepted",
+   "records": 102,
+   "states": {
+    "Karnataka": 49,
+    "Andhra Pradesh": 8,
+    "Tamil Nadu": 20,
+    "Kerala": 23,
+    "Goa": 2
+   },
+   "months": [
+    8,
+    8,
+    3,
+    6,
+    6,
+    8,
+    12,
+    13,
+    6,
+    14,
+    11,
+    7
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 102
+   }
+  },
+  "Lycodon flavicollis": {
+   "gbif_key": 5222828,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Karnataka": 3,
+    "Maharashtra": 1
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4
+   }
+  },
+  "Lycodon flavomaculatus": {
+   "gbif_key": 5222826,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Assam": 1,
+    "Maharashtra": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Lycodon gracilis": {
+   "gbif_key": 10903255,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Tamil Nadu": 1
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Lycodon hypsirhinoides": {
+   "gbif_key": 9474624,
+   "match": "accepted",
+   "records": 16,
+   "states": {
+    "Andaman and Nicobar": 15
+   },
+   "months": [
+    1,
+    3,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    6
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 11,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5
+   }
+  },
+  "Lycodon jara": {
+   "gbif_key": 5222798,
+   "match": "accepted",
+   "records": 6,
+   "states": {
+    "West Bengal": 3,
+    "Arunachal Pradesh": 1,
+    "Assam": 1,
+    "Meghalaya": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Lycodon laoensis": {
+   "gbif_key": 5222829,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Maharashtra": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1
+   }
+  },
+  "Lycodon striatus": {
+   "gbif_key": 9113553,
+   "match": "accepted",
+   "records": 49,
+   "states": {
+    "Telangana": 2,
+    "Andhra Pradesh": 9,
+    "West Bengal": 4,
+    "Tamil Nadu": 5,
+    "Maharashtra": 7,
+    "Karnataka": 8,
+    "Uttar Pradesh": 2,
+    "Madhya Pradesh": 3,
+    "Odisha": 3,
+    "Jharkhand": 2,
+    "Gujarat": 1,
+    "Rajasthan": 1,
+    "Kerala": 2
+   },
+   "months": [
+    1,
+    3,
+    7,
+    3,
+    0,
+    3,
+    10,
+    5,
+    6,
+    3,
+    3,
+    3
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 28,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 5,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 8,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 3
+   }
+  },
+  "Lycodon tiwarii": {
+   "gbif_key": 5222824,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Andaman and Nicobar": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Lycodon travancoricus": {
+   "gbif_key": 5222793,
+   "match": "accepted",
+   "records": 99,
+   "states": {
+    "Tamil Nadu": 17,
+    "Maharashtra": 14,
+    "Kerala": 26,
+    "Karnataka": 39,
+    "Puducherry": 1,
+    "Goa": 1
+   },
+   "months": [
+    4,
+    6,
+    4,
+    4,
+    9,
+    16,
+    7,
+    12,
+    9,
+    8,
+    11,
+    9
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 69,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 26,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 2,
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Lycodon zawi": {
+   "gbif_key": 5222785,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Meghalaya": 1,
+    "Madhya Pradesh": 1
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1
+   }
+  },
+  "Lytorhynchus paradoxus": {
+   "gbif_key": 2458615,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Rajasthan": 9
+   },
+   "months": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 6
+   }
+  },
+  "Macrovipera lebetinus": {
+   "gbif_key": 2444716,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Malayopython reticulatus": {
+   "gbif_key": 9260388,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Rajasthan": 1,
+    "Andaman and Nicobar": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Melanophidium bilineatum": {
+   "gbif_key": 2448724,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Karnataka": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Melanophidium khairei": {
+   "gbif_key": 10734518,
+   "match": "accepted",
+   "records": 15,
+   "states": {
+    "Maharashtra": 9,
+    "Karnataka": 6
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    2,
+    4,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 12
+   }
+  },
+  "Melanophidium punctatum": {
+   "gbif_key": 2448723,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Kerala": 1,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Melanophidium wynaudense": {
+   "gbif_key": 2448719,
+   "match": "accepted",
+   "records": 36,
+   "states": {
+    "Karnataka": 35,
+    "Kerala": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    4,
+    5,
+    4,
+    6,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 17,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 6,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 13
+   }
+  },
+  "Microcephalophis cantoris": {
+   "gbif_key": 2449736,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Microcephalophis gracilis": {
+   "gbif_key": 2449734,
+   "match": "same species, GBIF calls it Hydrophis gracilis",
+   "records": 1,
+   "states": {},
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Myriopholis blanfordii": {
+   "gbif_key": 8095756,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Myriopholis macrorhyncha": {
+   "gbif_key": 8050746,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Naja kaouthia": {
+   "gbif_key": 2470368,
+   "match": "accepted",
+   "records": 54,
+   "states": {
+    "Assam": 28,
+    "Sikkim": 2,
+    "West Bengal": 4,
+    "Arunachal Pradesh": 2,
+    "Mizoram": 12,
+    "Tripura": 1,
+    "Maharashtra": 1,
+    "Madhya Pradesh": 3,
+    "Andhra Pradesh": 1
+   },
+   "months": [
+    2,
+    1,
+    2,
+    4,
+    6,
+    4,
+    7,
+    7,
+    3,
+    9,
+    4,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 11,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 7,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 16,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 9,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 9,
+    "aad97542-a068-449d-adb3-a8e937f64cb4": 1,
+    "04169fce-7d4f-41f7-9dff-245960f5b59e": 1
+   }
+  },
+  "Naja naja": {
+   "gbif_key": 2470351,
+   "match": "accepted",
+   "records": 397,
+   "states": {
+    "Kerala": 28,
+    "Goa": 8,
+    "Maharashtra": 48,
+    "Telangana": 8,
+    "Karnataka": 156,
+    "Odisha": 3,
+    "Tamil Nadu": 41,
+    "Bihar": 3,
+    "West Bengal": 23,
+    "Rajasthan": 6,
+    "Chhattisgarh": 10,
+    "Uttar Pradesh": 5,
+    "Gujarat": 41,
+    "Andhra Pradesh": 4,
+    "Haryana": 1,
+    "Madhya Pradesh": 6,
+    "Himachal Pradesh": 1,
+    "Puducherry": 1,
+    "Assam": 1,
+    "Uttarakhand": 3
+   },
+   "months": [
+    32,
+    18,
+    18,
+    26,
+    30,
+    54,
+    44,
+    44,
+    42,
+    24,
+    27,
+    24
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 255,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 10,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 71,
+    "c24ce145-dc9a-4318-a222-83be982b2e3f": 2,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 9,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 9,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 4,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 7,
+    "a013718d-4d97-4fea-85d4-7f976c6cbb35": 1,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 3,
+    "4b286126-5658-44ac-b958-cc8fc0f511e1": 1,
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 1,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 3,
+    "78f98484-a7ef-4e6c-8b51-7464f1209591": 9,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 7,
+    "df9c8b86-9d36-4e29-91b3-4274dff053e5": 2,
+    "64be02e0-0c64-11dd-84d1-b8a03c50a862": 1,
+    "bbae6ccc-af83-4866-bed0-498b9adacbbe": 1
+   }
+  },
+  "Naja oxiana": {
+   "gbif_key": 2470322,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Naja sagittifera": {
+   "gbif_key": 2470365,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Andaman and Nicobar": 3
+   },
+   "months": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Oligodon affinis": {
+   "gbif_key": 5222621,
+   "match": "accepted",
+   "records": 14,
+   "states": {
+    "Kerala": 9,
+    "Karnataka": 3,
+    "Tamil Nadu": 2
+   },
+   "months": [
+    3,
+    1,
+    0,
+    3,
+    1,
+    0,
+    0,
+    2,
+    2,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 6,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 5,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 2,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Oligodon albocinctus": {
+   "gbif_key": 5222601,
+   "match": "accepted",
+   "records": 13,
+   "states": {
+    "Assam": 6,
+    "Arunachal Pradesh": 3,
+    "West Bengal": 3,
+    "Mizoram": 1
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    5,
+    1,
+    0,
+    1,
+    0,
+    2,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 8,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Oligodon arnensis": {
+   "gbif_key": 5222666,
+   "match": "accepted",
+   "records": 133,
+   "states": {
+    "Tamil Nadu": 24,
+    "Karnataka": 40,
+    "Andhra Pradesh": 18,
+    "Maharashtra": 22,
+    "Telangana": 7,
+    "Gujarat": 3,
+    "Rajasthan": 1,
+    "Kerala": 6,
+    "Madhya Pradesh": 5,
+    "Jharkhand": 1,
+    "Uttar Pradesh": 1,
+    "Uttarakhand": 1,
+    "Chhattisgarh": 3,
+    "West Bengal": 1
+   },
+   "months": [
+    10,
+    5,
+    3,
+    7,
+    7,
+    13,
+    20,
+    19,
+    12,
+    10,
+    10,
+    15
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 75,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 19,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 22,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 7,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 3,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 5,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Oligodon brevicauda": {
+   "gbif_key": 5222501,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Kerala": 1,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Oligodon catenatus": {
+   "gbif_key": 5222635,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Oligodon cinereus": {
+   "gbif_key": 10481077,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Arunachal Pradesh": 1,
+    "Mizoram": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 2
+   }
+  },
+  "Oligodon cyclurus": {
+   "gbif_key": 8907511,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "West Bengal": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3
+   }
+  },
+  "Oligodon dorsalis": {
+   "gbif_key": 5222659,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Oligodon erythrogaster": {
+   "gbif_key": 5222527,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Oligodon erythrorhachis": {
+   "gbif_key": 5222669,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Oligodon juglandifer": {
+   "gbif_key": 5222553,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Oligodon melaneus": {
+   "gbif_key": 5222608,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "0a2c45b6-6635-448e-91dc-4b68c25c12e7": 1
+   }
+  },
+  "Oligodon melanozonatus": {
+   "gbif_key": 5222528,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Oligodon nikhili": {
+   "gbif_key": 9538520,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Oligodon russelius": {
+   "gbif_key": null,
+   "match": "GBIF treats it as synonym of Oligodon arnensis"
+  },
+  "Oligodon taeniolatus": {
+   "gbif_key": 5222590,
+   "match": "accepted",
+   "records": 139,
+   "states": {
+    "Tamil Nadu": 43,
+    "Puducherry": 2,
+    "Karnataka": 31,
+    "Maharashtra": 7,
+    "Kerala": 32,
+    "Telangana": 3,
+    "Goa": 1,
+    "Andhra Pradesh": 14,
+    "Gujarat": 2,
+    "Rajasthan": 1,
+    "West Bengal": 1
+   },
+   "months": [
+    15,
+    11,
+    8,
+    10,
+    10,
+    11,
+    17,
+    11,
+    11,
+    8,
+    11,
+    13
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 117,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 11,
+    "c24ce145-dc9a-4318-a222-83be982b2e3f": 1,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 4,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 1
+   }
+  },
+  "Oligodon theobaldi": {
+   "gbif_key": 5222557,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Oligodon tillacki": {
+   "gbif_key": 12211792,
+   "match": "accepted",
+   "records": 14,
+   "states": {
+    "Goa": 1,
+    "Gujarat": 6,
+    "Maharashtra": 7
+   },
+   "months": [
+    1,
+    2,
+    0,
+    2,
+    1,
+    0,
+    3,
+    1,
+    0,
+    2,
+    1,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 10,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 4
+   }
+  },
+  "Oligodon travancoricus": {
+   "gbif_key": 5222642,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Kerala": 1,
+    "Tamil Nadu": 2
+   },
+   "months": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 1
+   }
+  },
+  "Oligodon venustus": {
+   "gbif_key": 5222567,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Tamil Nadu": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Oligodon violaceus": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Oligodon woodmasoni": {
+   "gbif_key": 5222499,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Andaman and Nicobar": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Ophiophagus hannah": {
+   "gbif_key": 2469850,
+   "match": "accepted",
+   "records": 449,
+   "states": {
+    "Andaman and Nicobar": 6,
+    "Assam": 12,
+    "Sikkim": 5,
+    "Arunachal Pradesh": 4,
+    "Uttarakhand": 5,
+    "Karnataka": 397,
+    "Goa": 1,
+    "Kerala": 3,
+    "Mizoram": 1,
+    "West Bengal": 6,
+    "Tamil Nadu": 2,
+    "Madhya Pradesh": 1,
+    "Meghalaya": 2,
+    "Odisha": 2
+   },
+   "months": [
+    3,
+    2,
+    4,
+    6,
+    5,
+    0,
+    6,
+    11,
+    2,
+    2,
+    1,
+    4
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 14,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 28,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 3,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "7f6dd0f7-9ed4-49c0-bb71-b2a9c7fed9f1": 383,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1,
+    "a79c2b50-6c8a-11de-8226-b8a03c50a862": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "db7e349e-65f6-4d56-bab3-69c97bfb4afd": 17
+   }
+  },
+  "Ophiophagus kaalinga": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Oreocryptophis porphyraceus": {
+   "gbif_key": 7775827,
+   "match": "accepted",
+   "records": 15,
+   "states": {
+    "Arunachal Pradesh": 3,
+    "Manipur": 1,
+    "Assam": 5,
+    "Meghalaya": 2,
+    "West Bengal": 3,
+    "Mizoram": 1
+   },
+   "months": [
+    1,
+    1,
+    0,
+    3,
+    1,
+    1,
+    1,
+    3,
+    1,
+    0,
+    2,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 7,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 7,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Ovophis monticola": {
+   "gbif_key": 9219837,
+   "match": "accepted",
+   "records": 26,
+   "states": {
+    "Arunachal Pradesh": 10,
+    "West Bengal": 6,
+    "Meghalaya": 4,
+    "Manipur": 3,
+    "Assam": 2,
+    "Sikkim": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    3,
+    1,
+    4,
+    4,
+    4,
+    2,
+    2,
+    1,
+    5
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 14,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 9,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1,
+    "861d3d64-f762-11e1-a439-00145eb45e9a": 2
+   }
+  },
+  "Ovophis zayuensis": {
+   "gbif_key": 2443802,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Arunachal Pradesh": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4
+   }
+  },
+  "Pareas andersonii": {
+   "gbif_key": 8166380,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Pareas kaduri": {
+   "gbif_key": 11181203,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Arunachal Pradesh": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "16a74f8d-6ac6-4fc3-917e-048d25a01097": 3
+   }
+  },
+  "Pareas macularius": {
+   "gbif_key": 2453046,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Pareas margaritophorus": {
+   "gbif_key": 2453034,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Pareas modestus": {
+   "gbif_key": 2453050,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Pareas monticola": {
+   "gbif_key": 2453058,
+   "match": "accepted",
+   "records": 6,
+   "states": {
+    "Arunachal Pradesh": 2,
+    "West Bengal": 2,
+    "Mizoram": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3
+   }
+  },
+  "Plagiopholis nuchalis": {
+   "gbif_key": 2453223,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Platyceps bholanathi": {
+   "gbif_key": 9286398,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Andhra Pradesh": 3,
+    "Tamil Nadu": 3,
+    "Karnataka": 2
+   },
+   "months": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    4
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5
+   }
+  },
+  "Platyceps gracilis": {
+   "gbif_key": 9554824,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Maharashtra": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Platyceps josephi": {
+   "gbif_key": 11162865,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Platyceps ladacensis": {
+   "gbif_key": 8958553,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Platyceps plinii": {
+   "gbif_key": 11143886,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Andhra Pradesh": 3,
+    "Gujarat": 4,
+    "Maharashtra": 2
+   },
+   "months": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 8,
+    "64be02e0-0c64-11dd-84d1-b8a03c50a862": 1
+   }
+  },
+  "Platyceps rhodorachis": {
+   "gbif_key": 5223134,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Himachal Pradesh": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Platyceps ventromaculatus": {
+   "gbif_key": 5223128,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Rajasthan": 3
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Platyceps vittacaudatus": {
+   "gbif_key": 9290492,
+   "match": "accepted (found as Argyrogena vittacaudata)",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Platyplectrurus madurensis": {
+   "gbif_key": 2448709,
+   "match": "accepted",
+   "records": 15,
+   "states": {
+    "Kerala": 1,
+    "Tamil Nadu": 14
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    4,
+    2,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 10,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Platyplectrurus trilineatus": {
+   "gbif_key": 2448714,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Tamil Nadu": 2,
+    "Kerala": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1
+   }
+  },
+  "Plectrurus aureus": {
+   "gbif_key": 5221845,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Kerala": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2
+   }
+  },
+  "Plectrurus guentheri": {
+   "gbif_key": 5221846,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Kerala": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Plectrurus perroteti": {
+   "gbif_key": 5221842,
+   "match": "accepted",
+   "records": 25,
+   "states": {
+    "Tamil Nadu": 23,
+    "Kerala": 2
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    4,
+    0,
+    0,
+    4,
+    3,
+    3,
+    3,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 12,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 8,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 1
+   }
+  },
+  "Proahaetulla antiqua": {
+   "gbif_key": 11149889,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Protobothrops himalayanus": {
+   "gbif_key": 9570014,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Protobothrops jerdonii": {
+   "gbif_key": 2444160,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Samdrup Jongkhar": 1,
+    "Arunachal Pradesh": 3,
+    "Manipur": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4,
+    "7e380070-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Protobothrops kaulbacki": {
+   "gbif_key": 2444146,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Protobothrops mucrosquamatus": {
+   "gbif_key": 9738226,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Arunachal Pradesh": 3
+   },
+   "months": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Psammodynastes pulverulentus": {
+   "gbif_key": 2456985,
+   "match": "accepted",
+   "records": 20,
+   "states": {
+    "Arunachal Pradesh": 4,
+    "Assam": 8,
+    "West Bengal": 7,
+    "Mizoram": 1
+   },
+   "months": [
+    0,
+    2,
+    2,
+    0,
+    1,
+    0,
+    6,
+    3,
+    2,
+    2,
+    2,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 5,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 14,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1
+   }
+  },
+  "Psammophis condanarus": {
+   "gbif_key": 5959500,
+   "match": "accepted",
+   "records": 7,
+   "states": {
+    "Uttarakhand": 2,
+    "Madhya Pradesh": 1,
+    "Telangana": 1,
+    "Karnataka": 1,
+    "Tamil Nadu": 1,
+    "Maharashtra": 1
+   },
+   "months": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Psammophis leithii": {
+   "gbif_key": 5959466,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Madhya Pradesh": 1,
+    "Gujarat": 3
+   },
+   "months": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3
+   }
+  },
+  "Psammophis longifrons": {
+   "gbif_key": 5959486,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Maharashtra": 3,
+    "Karnataka": 1
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 2
+   }
+  },
+  "Psammophis schokari": {
+   "gbif_key": 5959488,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Rajasthan": 2
+   },
+   "months": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Pseudoindotyphlops exiguus": {
+   "gbif_key": 9475537,
+   "match": "accepted (found as Indotyphlops exiguus)",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Pseudoindotyphlops porrectus": {
+   "gbif_key": 9249199,
+   "match": "accepted (found as Indotyphlops porrectus)",
+   "records": 4,
+   "states": {
+    "Karnataka": 1,
+    "Jharkhand": 1,
+    "Chhattisgarh": 1,
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1,
+    "64be02e0-0c64-11dd-84d1-b8a03c50a862": 1
+   }
+  },
+  "Pseudoplectrurus canaricus": {
+   "gbif_key": 2448827,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Karnataka": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Pseudoxenodon macrops": {
+   "gbif_key": 2452354,
+   "match": "accepted",
+   "records": 26,
+   "states": {
+    "Mizoram": 2,
+    "Arunachal Pradesh": 15,
+    "West Bengal": 7,
+    "Sikkim": 2
+   },
+   "months": [
+    1,
+    0,
+    1,
+    1,
+    4,
+    0,
+    4,
+    5,
+    1,
+    5,
+    2,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 18,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "861d3d64-f762-11e1-a439-00145eb45e9a": 3,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Ptyas doriae": {
+   "gbif_key": 11154026,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Ptyas korros": {
+   "gbif_key": 5224050,
+   "match": "accepted",
+   "records": 18,
+   "states": {
+    "Arunachal Pradesh": 3,
+    "Assam": 13,
+    "Mizoram": 1,
+    "Madhya Pradesh": 1
+   },
+   "months": [
+    1,
+    1,
+    0,
+    3,
+    3,
+    1,
+    1,
+    0,
+    2,
+    3,
+    1,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 6,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 7,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1
+   }
+  },
+  "Ptyas mucosa": {
+   "gbif_key": 5224052,
+   "match": "accepted",
+   "records": 629,
+   "states": {
+    "Kerala": 150,
+    "Karnataka": 167,
+    "Goa": 7,
+    "Maharashtra": 62,
+    "Andhra Pradesh": 15,
+    "Assam": 19,
+    "Uttarakhand": 8,
+    "Telangana": 19,
+    "Odisha": 2,
+    "Bihar": 1,
+    "Tamil Nadu": 70,
+    "NCT of Delhi": 3,
+    "Gujarat": 17,
+    "Uttar Pradesh": 4,
+    "Puducherry": 4,
+    "Andaman and Nicobar": 3,
+    "Haryana": 2,
+    "Chhattisgarh": 6,
+    "West Bengal": 27,
+    "Rajasthan": 7,
+    "Arunachal Pradesh": 1,
+    "Himachal Pradesh": 1,
+    "Madhya Pradesh": 28
+   },
+   "months": [
+    50,
+    49,
+    37,
+    41,
+    41,
+    55,
+    57,
+    50,
+    71,
+    51,
+    54,
+    42
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 404,
+    "b219d9b5-ab67-46a2-85b6-278cd7e30f93": 2,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 7,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 111,
+    "5118b71e-6eb2-45c7-a52d-a4d61a5b9dc0": 2,
+    "04ec8f88-c397-44e7-8cfb-8cdf5f961ca7": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 7,
+    "c24ce145-dc9a-4318-a222-83be982b2e3f": 1,
+    "192a85e0-c8a3-4872-a678-7260fceb8b23": 1,
+    "65830355-6c6b-4cd0-81c6-71907543ba26": 4,
+    "a255c20a-10de-4bb7-8ba8-10ba413a9845": 1,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 21,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 25,
+    "2fa79c4d-749f-4ebc-92b2-7442a7b87d5a": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 12,
+    "4b286126-5658-44ac-b958-cc8fc0f511e1": 2,
+    "6ac3f774-d9fb-4796-b3e9-92bf6c81c084": 2,
+    "4c627c3e-5c70-4874-9c03-e8de46e4a9c3": 9,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 2,
+    "8e479b8f-ac16-4bed-a11a-bc7e27c31663": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 6,
+    "aad97542-a068-449d-adb3-a8e937f64cb4": 2,
+    "64be02e0-0c64-11dd-84d1-b8a03c50a862": 1,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1,
+    "bbae6ccc-af83-4866-bed0-498b9adacbbe": 1
+   }
+  },
+  "Ptyas nigromarginata": {
+   "gbif_key": 5224063,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Nagaland": 1,
+    "Arunachal Pradesh": 3,
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Python bivittatus": {
+   "gbif_key": 4820533,
+   "match": "accepted",
+   "records": 27,
+   "states": {
+    "Assam": 20,
+    "Zhemgang": 2,
+    "Nagaland": 1,
+    "West Bengal": 4
+   },
+   "months": [
+    3,
+    2,
+    1,
+    0,
+    4,
+    2,
+    6,
+    1,
+    0,
+    2,
+    5,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 12,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 15
+   }
+  },
+  "Python molurus": {
+   "gbif_key": 2465369,
+   "match": "accepted",
+   "records": 169,
+   "states": {
+    "Goa": 6,
+    "Rajasthan": 19,
+    "Madhya Pradesh": 5,
+    "Telangana": 4,
+    "Kerala": 23,
+    "Maharashtra": 13,
+    "Gujarat": 2,
+    "Tamil Nadu": 22,
+    "Karnataka": 14,
+    "Odisha": 2,
+    "Andhra Pradesh": 9,
+    "Uttar Pradesh": 6,
+    "Chhattisgarh": 5,
+    "West Bengal": 2,
+    "Assam": 18,
+    "Jharkhand": 1
+   },
+   "months": [
+    11,
+    13,
+    5,
+    8,
+    10,
+    14,
+    15,
+    18,
+    16,
+    23,
+    19,
+    15
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 97,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 5,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 28,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 21,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 6,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "6ac3f774-d9fb-4796-b3e9-92bf6c81c084": 5,
+    "4c627c3e-5c70-4874-9c03-e8de46e4a9c3": 3,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 2
+   }
+  },
+  "Rhabdophis bindi": {
+   "gbif_key": 11445903,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Assam": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Rhabdophis helleri": {
+   "gbif_key": 11554463,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Assam": 6,
+    "West Bengal": 1,
+    "Mizoram": 1,
+    "Arunachal Pradesh": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    3,
+    1,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 9
+   }
+  },
+  "Rhabdophis himalayanus": {
+   "gbif_key": 2452285,
+   "match": "accepted",
+   "records": 12,
+   "states": {
+    "Arunachal Pradesh": 10,
+    "Assam": 1,
+    "Nagaland": 1
+   },
+   "months": [
+    0,
+    0,
+    1,
+    2,
+    3,
+    2,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 9,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3
+   }
+  },
+  "Rhabdophis leonardi": {
+   "gbif_key": 2452227,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Arunachal Pradesh": 2,
+    "Nagaland": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3
+   }
+  },
+  "Rhabdophis nuchalis": {
+   "gbif_key": 2452233,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Rhabdophis plumbicolor": {
+   "gbif_key": 11133187,
+   "match": "accepted",
+   "records": 82,
+   "states": {
+    "Maharashtra": 30,
+    "Andhra Pradesh": 2,
+    "Karnataka": 10,
+    "Tamil Nadu": 27,
+    "Chhattisgarh": 1,
+    "Meghalaya": 1,
+    "Goa": 3,
+    "Kerala": 3,
+    "Odisha": 1,
+    "Madhya Pradesh": 2,
+    "Gujarat": 2
+   },
+   "months": [
+    0,
+    2,
+    1,
+    8,
+    6,
+    7,
+    15,
+    7,
+    9,
+    9,
+    10,
+    7
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 23,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 12,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 30,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 5,
+    "d0d5ef85-71b2-4da6-b6f6-c1c3d60987d3": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 4,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 6,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1
+   }
+  },
+  "Rhabdophis subminiatus": {
+   "gbif_key": 8904282,
+   "match": "accepted",
+   "records": 43,
+   "states": {
+    "Assam": 37,
+    "Arunachal Pradesh": 2,
+    "Meghalaya": 1,
+    "Andaman and Nicobar": 2,
+    "Madhya Pradesh": 1
+   },
+   "months": [
+    6,
+    4,
+    3,
+    3,
+    2,
+    0,
+    2,
+    1,
+    2,
+    3,
+    8,
+    8
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 13,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 25,
+    "dc0167b0-0bec-40cc-bbf7-ec353baa73a7": 2,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 2,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1
+   }
+  },
+  "Rhabdops aquaticus": {
+   "gbif_key": 9504820,
+   "match": "accepted",
+   "records": 10,
+   "states": {
+    "Maharashtra": 8,
+    "Karnataka": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    2,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c8ec7393-e187-4230-8dc5-c8f9ef544d3c": 3
+   }
+  },
+  "Rhabdops olivaceus": {
+   "gbif_key": 2453066,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Maharashtra": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Rhinophis fergusonianus": {
+   "gbif_key": 2448687,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Kerala": 5
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "48511291-2bad-42a2-8d03-274c591b18b4": 4
+   }
+  },
+  "Rhinophis goweri": {
+   "gbif_key": 9309522,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Rhinophis karinthandani": {
+   "gbif_key": 10775454,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Kerala": 1,
+    "Karnataka": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1
+   }
+  },
+  "Rhinophis melanoleucus": {
+   "gbif_key": 10739971,
+   "match": "accepted",
+   "records": 6,
+   "states": {
+    "Kerala": 6
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "01c65866-d144-48f2-a2bc-4a6d40a4ec58": 6
+   }
+  },
+  "Rhinophis sanguineus": {
+   "gbif_key": 2448706,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Rhinophis travancoricus": {
+   "gbif_key": 2448690,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Kerala": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Sahyadriophis beddomei": {
+   "gbif_key": 9601488,
+   "match": "same species, GBIF calls it Hebius beddomei (found as Amphiesma beddomei)",
+   "records": 27,
+   "states": {
+    "Karnataka": 14,
+    "Kerala": 7,
+    "Tamil Nadu": 5,
+    "Maharashtra": 1
+   },
+   "months": [
+    0,
+    1,
+    0,
+    2,
+    1,
+    1,
+    2,
+    4,
+    1,
+    7,
+    3,
+    4
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 21,
+    "5118b71e-6eb2-45c7-a52d-a4d61a5b9dc0": 1,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 2,
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Sahyadriophis uttaraghati": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Sibynophis bistrigatus": {
+   "gbif_key": 2456243,
+   "match": "accepted",
+   "records": 1,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Sibynophis collaris": {
+   "gbif_key": 2456240,
+   "match": "accepted",
+   "records": 17,
+   "states": {
+    "Arunachal Pradesh": 6,
+    "Uttarakhand": 3,
+    "Himachal Pradesh": 1,
+    "Assam": 1,
+    "Manipur": 1,
+    "Tamil Nadu": 1,
+    "Sikkim": 1,
+    "West Bengal": 2,
+    "Meghalaya": 1
+   },
+   "months": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    0,
+    4,
+    1,
+    2,
+    4,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 8,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 3
+   }
+  },
+  "Sibynophis sagittarius": {
+   "gbif_key": 2456233,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Uttarakhand": 2,
+    "Bihar": 1,
+    "Odisha": 1,
+    "Chhattisgarh": 1
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Sibynophis subpunctatus": {
+   "gbif_key": 2456270,
+   "match": "accepted",
+   "records": 35,
+   "states": {
+    "Tamil Nadu": 7,
+    "Andhra Pradesh": 3,
+    "Maharashtra": 4,
+    "Kerala": 5,
+    "Odisha": 1,
+    "Karnataka": 9,
+    "Goa": 1,
+    "Telangana": 1,
+    "Gujarat": 4
+   },
+   "months": [
+    6,
+    2,
+    3,
+    6,
+    4,
+    1,
+    2,
+    0,
+    1,
+    1,
+    4,
+    5
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 25,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 6,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 2,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 1
+   }
+  },
+  "Sinomicrurus gorei": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Sinomicrurus macclellandi": {
+   "gbif_key": 2470516,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Arunachal Pradesh": 2,
+    "West Bengal": 3,
+    "Sikkim": 2,
+    "Assam": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    1,
+    4,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Smithophis arunachalensis": {
+   "gbif_key": 10743336,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Arunachal Pradesh": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "b2701eb2-3a17-4e33-907b-37e810df5ce3": 4
+   }
+  },
+  "Smithophis atemporalis": {
+   "gbif_key": 10389355,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Mizoram": 3,
+    "Assam": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "9fa4fe9c-574a-48e0-a659-390bb7216997": 3,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Smithophis bicolor": {
+   "gbif_key": 9899256,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Mizoram": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1
+   }
+  },
+  "Smithophis mizoramensis": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Spalerosophis arenarius": {
+   "gbif_key": 2458801,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Rajasthan": 1
+   },
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Spalerosophis atriceps": {
+   "gbif_key": 2458817,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Spalerosophis diadema": {
+   "gbif_key": 9150197,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "NCT of Delhi": 1,
+    "Chhattisgarh": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1
+   }
+  },
+  "Stoliczkia khasiensis": {
+   "gbif_key": 2457831,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Stoliczkia vanhnuailianai": {
+   "gbif_key": 11834333,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Teretrurus agumbensis": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Teretrurus albiventer": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Teretrurus hewstoni": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Teretrurus periyarensis": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Teretrurus rhodogaster": {
+   "gbif_key": 2448840,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Teretrurus sanguineus": {
+   "gbif_key": 2448811,
+   "match": "accepted",
+   "records": 9,
+   "states": {
+    "Tamil Nadu": 5,
+    "Kerala": 4
+   },
+   "months": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    4,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2
+   }
+  },
+  "Teretrurus siruvaniensis": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Teretrurus travancoricus": {
+   "gbif_key": null,
+   "match": "GBIF treats it as synonym of Teretrurus sanguineus"
+  },
+  "Trachischium apteii": {
+   "gbif_key": 11173464,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trachischium fuscum": {
+   "gbif_key": 2454557,
+   "match": "accepted",
+   "records": 17,
+   "states": {
+    "West Bengal": 15,
+    "Sikkim": 2
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 8,
+    "861d3d64-f762-11e1-a439-00145eb45e9a": 9
+   }
+  },
+  "Trachischium guentheri": {
+   "gbif_key": 2454551,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Trachischium hmuifang": {
+   "gbif_key": 9620876,
+   "match": "accepted (found as Blythia hmuifang)",
+   "records": 3,
+   "states": {
+    "Mizoram": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "b2ccefea-b965-4f52-a78e-5b00c9c0ad8c": 2
+   }
+  },
+  "Trachischium laeve": {
+   "gbif_key": 2454547,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Uttarakhand": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Trachischium monticola": {
+   "gbif_key": 2454552,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trachischium reticulata": {
+   "gbif_key": 5224559,
+   "match": "accepted (found as Blythia reticulata)",
+   "records": 2,
+   "states": {
+    "Mizoram": 1,
+    "Assam": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Trachischium sushantai": {
+   "gbif_key": 9453945,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trachischium tenuiceps": {
+   "gbif_key": 2454549,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trimeresurus albolabris": {
+   "gbif_key": 8219807,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Assam": 1,
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "d3b6cb30-0a64-4f82-91ea-0bb14637ee17": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Trimeresurus andersonii": {
+   "gbif_key": 7654364,
+   "match": "accepted",
+   "records": 11,
+   "states": {
+    "Andaman and Nicobar": 8,
+    "Karnataka": 1
+   },
+   "months": [
+    5,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 6,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Trimeresurus arunachalensis": {
+   "gbif_key": 10716106,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trimeresurus cantori": {
+   "gbif_key": 2444772,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Andaman and Nicobar": 7
+   },
+   "months": [
+    3,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 6,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Trimeresurus davidi": {
+   "gbif_key": 11171838,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trimeresurus erythrurus": {
+   "gbif_key": 2444110,
+   "match": "accepted",
+   "records": 24,
+   "states": {
+    "Assam": 13,
+    "Mizoram": 2,
+    "Tripura": 1,
+    "West Bengal": 8
+   },
+   "months": [
+    0,
+    0,
+    1,
+    1,
+    4,
+    3,
+    7,
+    2,
+    1,
+    3,
+    1,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 19,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5
+   }
+  },
+  "Trimeresurus labialis": {
+   "gbif_key": 2444806,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Andaman and Nicobar": 2
+   },
+   "months": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Trimeresurus mayaae": {
+   "gbif_key": 12206890,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "West Bengal": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Trimeresurus medoensis": {
+   "gbif_key": 2444509,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Arunachal Pradesh": 5
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Trimeresurus mutabilis": {
+   "gbif_key": 2444805,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Andaman and Nicobar": 2
+   },
+   "months": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Trimeresurus popeiorum": {
+   "gbif_key": 2444101,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Mizoram": 1,
+    "West Bengal": 5,
+    "Arunachal Pradesh": 1,
+    "Madhya Pradesh": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 6,
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1
+   }
+  },
+  "Trimeresurus salazar": {
+   "gbif_key": 10877666,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trimeresurus septentrionalis": {
+   "gbif_key": 7837901,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Uttarakhand": 4,
+    "Himachal Pradesh": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    4,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 7,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1
+   }
+  },
+  "Trimeresurus stejnegeri": {
+   "gbif_key": 2444513,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trimeresurus uetzi": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Trimerodytes percarinatus": {
+   "gbif_key": 10839770,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Trimerodytes yunnanensis": {
+   "gbif_key": 11128954,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Tropidolaemus huttoni": {
+   "gbif_key": 2443718,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Uropeltis arcticeps": {
+   "gbif_key": 2448799,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Kerala": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Uropeltis beddomii": {
+   "gbif_key": 2448804,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Kerala": 1,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Uropeltis bhupathyi": {
+   "gbif_key": 10780950,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Tamil Nadu": 8
+   },
+   "months": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    3,
+    0,
+    1
+   ],
+   "datasets": {
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 7,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Uropeltis bicatenata": {
+   "gbif_key": 7603524,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Maharashtra": 8
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    4,
+    0,
+    0,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 8
+   }
+  },
+  "Uropeltis broughami": {
+   "gbif_key": 2448742,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Uropeltis caudomaculata": {
+   "gbif_key": null,
+   "match": "no exact match (NONE)"
+  },
+  "Uropeltis ceylanica": {
+   "gbif_key": 7396691,
+   "match": "accepted",
+   "records": 10,
+   "states": {
+    "Tamil Nadu": 4,
+    "Kerala": 6
+   },
+   "months": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    0,
+    3,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 5,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2
+   }
+  },
+  "Uropeltis dindigalensis": {
+   "gbif_key": 2448807,
+   "match": "accepted",
+   "records": 8,
+   "states": {
+    "Tamil Nadu": 8
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 7
+   }
+  },
+  "Uropeltis ellioti": {
+   "gbif_key": 2448745,
+   "match": "accepted",
+   "records": 15,
+   "states": {
+    "Karnataka": 10,
+    "Maharashtra": 2,
+    "Madhya Pradesh": 2,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    2,
+    2,
+    2,
+    1,
+    2
+   ],
+   "datasets": {
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 5,
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 1,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 6,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1
+   }
+  },
+  "Uropeltis grandis": {
+   "gbif_key": 2448769,
+   "match": "accepted",
+   "records": 1,
+   "states": {
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 1
+   }
+  },
+  "Uropeltis guentheri": {
+   "gbif_key": null,
+   "match": "GBIF treats it as synonym of Uropeltis pulneyensis"
+  },
+  "Uropeltis jerdoni": {
+   "gbif_key": 12200858,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Karnataka": 3
+   },
+   "months": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3
+   }
+  },
+  "Uropeltis liura": {
+   "gbif_key": 2448780,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Tamil Nadu": 5
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 4
+   }
+  },
+  "Uropeltis macrolepis": {
+   "gbif_key": 9212284,
+   "match": "accepted",
+   "records": 26,
+   "states": {
+    "Maharashtra": 25,
+    "Gujarat": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    4,
+    9,
+    6,
+    3,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 5,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 20,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Uropeltis macrorhyncha": {
+   "gbif_key": 2448749,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Uropeltis maculata": {
+   "gbif_key": 9493543,
+   "match": "accepted",
+   "records": 6,
+   "states": {
+    "Kerala": 5,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Uropeltis madurensis": {
+   "gbif_key": 9253408,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Tamil Nadu": 5
+   },
+   "months": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "datasets": {
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 2,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "821cc27a-e3bb-4bc5-ac34-89ada245069d": 2
+   }
+  },
+  "Uropeltis myhendrae": {
+   "gbif_key": 2448728,
+   "match": "accepted",
+   "records": 7,
+   "states": {
+    "Kerala": 7
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    2,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Uropeltis nitida": {
+   "gbif_key": 2448757,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Tamil Nadu": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1
+   }
+  },
+  "Uropeltis ocellata": {
+   "gbif_key": 2448785,
+   "match": "accepted",
+   "records": 18,
+   "states": {
+    "Kerala": 4,
+    "Tamil Nadu": 14
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    1,
+    2,
+    4,
+    5,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 10,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4,
+    "87083cf0-d854-4592-bea3-08ed8c01d09d": 1,
+    "4b286126-5658-44ac-b958-cc8fc0f511e1": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 1,
+    "7e380070-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Uropeltis petersi": {
+   "gbif_key": 2448731,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Uropeltis phipsonii": {
+   "gbif_key": 2448793,
+   "match": "accepted",
+   "records": 29,
+   "states": {
+    "Maharashtra": 18,
+    "Karnataka": 11
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    7,
+    6,
+    8,
+    6,
+    0,
+    1
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 23,
+    "3d3b2918-43ae-4b8f-867b-71e12bd07fc8": 5
+   }
+  },
+  "Uropeltis pulneyensis": {
+   "gbif_key": 2448733,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Kerala": 2,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "datasets": {
+    "65908f95-5ab6-48d9-bf6d-6da274ed730e": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Uropeltis rajendrani": {
+   "gbif_key": 11148306,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Uropeltis rubrolineata": {
+   "gbif_key": 8285261,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Tamil Nadu": 2
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Uropeltis rubromaculata": {
+   "gbif_key": 2448739,
+   "match": "accepted",
+   "records": 5,
+   "states": {
+    "Kerala": 4,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Uropeltis shorttii": {
+   "gbif_key": 9426453,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Tamil Nadu": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 4
+   }
+  },
+  "Uropeltis tricuspida": {
+   "gbif_key": 12255939,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Kerala": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "68f403c4-bc30-424c-ba79-25ff74010bd5": 2
+   }
+  },
+  "Uropeltis woodmasoni": {
+   "gbif_key": 2448796,
+   "match": "accepted",
+   "records": 2,
+   "states": {
+    "Tamil Nadu": 2
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Wallaceophis gujaratensis": {
+   "gbif_key": 8740459,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Gujarat": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    0
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 4
+   }
+  },
+  "Wallophis brachyura": {
+   "gbif_key": 5959658,
+   "match": "accepted (found as Coronella brachyura)",
+   "records": 4,
+   "states": {
+    "Telangana": 1,
+    "Maharashtra": 2,
+    "Madhya Pradesh": 1
+   },
+   "months": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "f334ae5e-0991-44bb-b64b-d602f4c8c289": 2,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2
+   }
+  },
+  "Xenochrophis cerasogaster": {
+   "gbif_key": 2454871,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "West Bengal": 4
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1,
+    "8d455dd5-0640-4211-acd1-8e88b171cfda": 1
+   }
+  },
+  "Xenochrophis trianguligerus": {
+   "gbif_key": 2454920,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Andaman and Nicobar": 2
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 2,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Xenopeltis unicolor": {
+   "gbif_key": 7356155,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Madhya Pradesh": 1,
+    "Andaman and Nicobar": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "datasets": {
+    "040c5662-da76-4782-a48e-cdea1892d14c": 1,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "8598edb6-f762-11e1-a439-00145eb45e9a": 1
+   }
+  },
+  "Xylophis captaini": {
+   "gbif_key": 7793565,
+   "match": "accepted",
+   "records": 4,
+   "states": {
+    "Kerala": 4
+   },
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 3,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 1
+   }
+  },
+  "Xylophis deepaki": {
+   "gbif_key": 11188094,
+   "match": "accepted",
+   "records": 0,
+   "states": {},
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {}
+  },
+  "Xylophis mosaicus": {
+   "gbif_key": 10853124,
+   "match": "accepted",
+   "records": 10,
+   "states": {
+    "Kerala": 9,
+    "Tamil Nadu": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    1,
+    1,
+    0,
+    0,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 3,
+    "98e13ef7-c43b-46c1-8fe6-6e2ccf1e4811": 7
+   }
+  },
+  "Xylophis perroteti": {
+   "gbif_key": 2455460,
+   "match": "accepted",
+   "records": 23,
+   "states": {
+    "Tamil Nadu": 22,
+    "Andhra Pradesh": 1
+   },
+   "months": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    6,
+    2,
+    3,
+    1,
+    1,
+    4,
+    2
+   ],
+   "datasets": {
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 14,
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 7,
+    "76dd8f0d-2daa-4a69-9fcd-55e04230334a": 1,
+    "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34": 1
+   }
+  },
+  "Xylophis stenorhynchus": {
+   "gbif_key": 2455464,
+   "match": "accepted",
+   "records": 3,
+   "states": {
+    "Kerala": 3
+   },
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "datasets": {
+    "c6b86c40-ff71-4e5e-902c-111f400d0d56": 1,
+    "cece4fc2-1fec-4bb5-a335-7252548e3f0b": 2
+   }
+  }
+ }
+}

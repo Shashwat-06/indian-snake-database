@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below, and also credit the underlying sources listed in the README."
+title: "Indian Snake Database"
+abstract: "An open, cited database of India's 376 snake species (built on a world list of 4,251 species): identification, venom and safety information, behaviour, distribution by Indian state, and names in Indian languages. Every fact cites its source."
+type: dataset
+authors:
+  - name: "Shashwat"
+    email: "work.shashwatojha@gmail.com"
+version: "0.2.0"
+date-released: "2026-12-09"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/Shashwat-06/indian-snake-database"
+keywords:
+  - snakes
+  - India
+  - herpetology
+  - snakebite
+  - venom
+  - biodiversity
+  - open data
+  - Indian languages

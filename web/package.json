@@ -1,0 +1,26 @@
+{
+  "name": "indian-snake-database-web",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Website for the Indian Snake Database: search India's snakes, venom and first-aid info, names in Indian languages.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "export-data": "python3 ../scripts/10_export_web.py ../snakes.db data"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

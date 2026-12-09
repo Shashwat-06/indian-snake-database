@@ -1,0 +1,30 @@
+Atractus attenuates	no synonym
+Atractus eriki	ranges do not overlap with Atractus indistinctus
+Azemiops kharini	no synonym
+Erythrolamprus epinephalus	no synonym
+Eryx tataricus	ambiguous: Eryx miliaris | Eryx vittatus
+Euprepiophis conspicillata	no synonym
+Hebius nicobariense	ranges do not overlap with Thamnophis saurita
+Hydrophis gracilis	no synonym
+Leptodeira polysticta	ambiguous: Leptodeira annulata | Leptodeira septentrionalis
+Letheobia decorosus	no synonym
+Letheobia logonensis	ranges do not overlap with Letheobia weidholzi
+Lycodon dumerilii	no synonym
+Lycodon meridionalis	no synonym
+Lycodon muelleri	no synonym
+Lycodon namdongensis	no synonym
+Macrovipera schweizeri	ranges do not overlap with Macrovipera lebetinus
+Madatyphlops cariei	no synonym
+Micrurus nebularis	no synonym
+Micrurus pachecogili	no synonym
+Micrurus peruvianus	no synonym
+Micrurus petersi	no synonym
+Micrurus steindachneri	no synonym
+Micrurus tikuna	no synonym
+Psammophis trinasalis	ambiguous: Psammophis leightoni | Psammophis afroccidentalis
+Rhabdophis guangdongensis	ranges do not overlap with Rhabdophis angeli
+Sinomicrurus houi	no synonym
+Sonora annulatus	no synonym
+Storeria hidalgoensis	ranges do not overlap with Storeria occipitomaculata
+Vipera olguni	no synonym
+Vipera shemakhensis	no synonym

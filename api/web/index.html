@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake data viewer</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --ink: #1d2320; --muted: #6b726e; --line: #e3e1da;
+    --accent: #2f5d50; --accent-soft: #e6efe9;
+    --v-high: #8f1d1d; --v-ven: #c0392b; --v-mild: #c77d12; --v-unk: #5d6670; --v-safe: #2e7d5b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+         background: var(--bg); color: var(--ink); }
+  header { background: var(--accent); color: #fff; padding: 14px 24px; display: flex; align-items: baseline;
+           gap: 16px; flex-wrap: wrap; }
+  header h1 { margin: 0; font-size: 20px; font-weight: 650; }
+  header .stats { opacity: .85; font-size: 13px; }
+  .warn { background: #fff4e5; border-bottom: 1px solid #f1d8b3; color: #6b4a12; padding: 8px 24px; font-size: 13px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 24px; background: var(--card);
+             border-bottom: 1px solid var(--line); }
+  .filters input, .filters select { font: inherit; padding: 8px 10px; border: 1px solid var(--line);
+             border-radius: 8px; background: #fff; }
+  .filters input[type=search] { flex: 1 1 260px; }
+  .filters select { max-width: 100%; }
+  .filters label { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+  main { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 0; min-height: calc(100vh - 160px); }
+  #list { border-right: 1px solid var(--line); overflow-y: auto; max-height: calc(100vh - 160px); background: var(--card); }
+  #count { padding: 10px 16px; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--line); }
+  .item { padding: 10px 16px; border-bottom: 1px solid var(--line); cursor: pointer; }
+  .item:hover { background: #fafaf7; }
+  .item.active { background: var(--accent-soft); }
+  .item .en { font-weight: 600; }
+  .item .sci { font-style: italic; color: var(--muted); font-size: 13px; }
+  .item .local { font-size: 13px; margin-top: 2px; }
+  .more { margin: 12px 16px; }
+  button { font: inherit; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--accent);
+           background: #fff; color: var(--accent); cursor: pointer; }
+  #detail { padding: 22px 28px; overflow-y: auto; max-height: calc(100vh - 160px); }
+  .empty { color: var(--muted); padding: 40px; text-align: center; }
+  .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600;
+           color: #fff; white-space: nowrap; }
+  .highly_venomous { background: var(--v-high); } .venomous { background: var(--v-ven); }
+  .mildly_venomous { background: var(--v-mild); } .unknown { background: var(--v-unk); }
+  .likely_non_venomous, .non_venomous { background: var(--v-safe); }
+  h2.title { margin: 0 0 2px; font-size: 26px; }
+  .subtitle { color: var(--muted); margin-bottom: 14px; }
+  .subtitle i { color: var(--ink); }
+  .section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px;
+             margin-bottom: 14px; }
+  .section h3 { margin: 0 0 10px; font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); }
+  .venom-box { border-left: 5px solid var(--v-unk); }
+  .venom-box.highly_venomous, .venom-box.venomous { border-left-color: var(--v-ven); background: #fff; }
+  .venom-box.mildly_venomous { border-left-color: var(--v-mild); background: #fff; }
+  .venom-box.likely_non_venomous { border-left-color: var(--v-safe); background: #fff; }
+  dl { display: grid; grid-template-columns: 170px 1fr; gap: 6px 14px; margin: 0; }
+  dt { color: var(--muted); font-size: 13px; }
+  dd { margin: 0; }
+  .none { color: #b0b4b1; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 2px 8px; font-size: 13px; }
+  .chip.gbif { background: #eef1f6; color: #34507a; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; }
+  .months { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; align-items: end; height: 110px; margin-top: 6px; }
+  .bar { background: var(--accent); border-radius: 3px 3px 0 0; min-height: 2px; position: relative; }
+  .mlabels { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; font-size: 11px; color: var(--muted); text-align: center; }
+  .note { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  a { color: var(--accent); }
+  .links a { margin-right: 14px; }
+  .sources { font-size: 13px; color: var(--muted); word-break: break-word; }
+  .look { cursor: pointer; text-decoration: underline; }
+  @media (max-width: 800px) {
+    main { grid-template-columns: 1fr; }
+    .filters input[type=search], .filters select { flex: 1 1 100%; }
+    #list { max-height: 50vh !important; }
+    #detail { max-height: none; }
+    dl { grid-template-columns: 1fr; }
+    dt { margin-top: 6px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🐍 Snake data viewer</h1>
+  <span class="stats" id="stats"></span>
+</header>
+<div class="warn">Venom information is not yet checked by an expert. If you are not sure which snake it was, treat it as venomous.</div>
+
+<div class="filters">
+  <input type="search" id="q" placeholder="Search any name: Naja naja, cobra, नाग, கட்டுவிரியன்…">
+  <select id="state"><option value="">All states</option></select>
+  <select id="venom">
+    <option value="">Any venom status</option>
+    <option value="highly_venomous">Highly venomous</option>
+    <option value="venomous">Venomous</option>
+    <option value="mildly_venomous">Mildly venomous</option>
+    <option value="unknown">Unknown</option>
+    <option value="likely_non_venomous">Probably harmless</option>
+  </select>
+  <select id="lang"><option value="">Local names: none</option></select>
+  <label><input type="checkbox" id="india" checked> India only</label>
+</div>
+
+<main>
+  <section id="list"><div id="count">Loading…</div><div id="items"></div>
+    <div class="more"><button id="more" hidden>Load more</button></div></section>
+  <section id="detail"><div class="empty">Pick a snake on the left to see everything we have about it.</div></section>
+</main>
+
+<script>
+const API = "";              // same server as the API
+const PAGE = 30;
+let offset = 0, current = null;
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const none = '<span class="none">not known yet</span>';
+const pretty = x => typeof x === "string" && /^[a-z]+(_[a-z]+)+$/.test(x) ? x.replace(/_/g, " ") : x;  // front_fixed -> front fixed
+const val = v => (v === null || v === undefined || v === "" || (Array.isArray(v) && !v.length)) ? none
+               : Array.isArray(v) ? esc(v.map(pretty).join(", ")) : esc(pretty(v));
+const badge = v => `<span class="badge ${esc(v.status)}">${esc(v.label)}</span>`;
+const MONTHS = ["J","F","M","A","M","J","J","A","S","O","N","D"];
+
+async function get(path) {
+  const r = await fetch(API + path);
+  if (!r.ok) throw new Error(`${r.status} ${path}`);
+  return r.json();
+}
+
+async function init() {
+  const [info, states, langs] = await Promise.all([get("/"), get("/states"), get("/languages")]);
+  $("stats").textContent = `${info.species_worldwide.toLocaleString()} species worldwide · ${info.species_in_india} in India · ${info.indian_species_with_local_names} Indian snakes with local names`;
+  for (const s of states) $("state").insertAdjacentHTML("beforeend",
+      `<option value="${esc(s.code)}">${esc(s.name)} (${s.snake_count})</option>`);
+  for (const l of langs.filter(l => l.is_indian)) $("lang").insertAdjacentHTML("beforeend",
+      `<option value="${esc(l.code)}">${esc(l.name)}${l.native_name ? " · " + esc(l.native_name) : ""} (${l.snakes_with_names})</option>`);
+  search(true);
+}
+
+function params() {
+  const p = new URLSearchParams({limit: PAGE, offset, india_only: $("india").checked});
+  for (const k of ["q", "state", "venom", "lang"]) if ($(k).value.trim()) p.set(k, $(k).value.trim());
+  return p;
+}
+
+async function search(reset) {
+  if (reset) { offset = 0; $("items").innerHTML = ""; }
+  const data = await get("/snakes?" + params());
+  $("count").textContent = `${data.total} snake${data.total === 1 ? "" : "s"}`;
+  for (const s of data.results) {
+    const local = s.local_names && s.local_names.length ? `<div class="local">${esc(s.local_names.join(" · "))}</div>` : "";
+    $("items").insertAdjacentHTML("beforeend",
+      `<div class="item" data-slug="${esc(s.slug)}">
+         <div class="en">${esc(s.english_name || s.scientific_name)} ${badge(s.venom)}</div>
+         <div class="sci">${esc(s.scientific_name)} · ${esc(s.family)}</div>${local}</div>`);
+  }
+  offset += data.results.length;
+  $("more").hidden = offset >= data.total;
+}
+
+function section(title, body, cls = "") { return `<div class="section ${cls}"><h3>${title}</h3>${body}</div>`; }
+function rows(pairs) { return "<dl>" + pairs.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("") + "</dl>"; }
+
+async function show(slug) {
+  current = slug;
+  document.querySelectorAll(".item").forEach(el => el.classList.toggle("active", el.dataset.slug === slug));
+  $("detail").innerHTML = '<div class="empty">Loading…</div>';
+  const s = await get("/snakes/" + encodeURIComponent(slug));
+  const v = s.venom, id = s.identify, life = s.life, w = s.where;
+  const en = s.names.en ? s.names.en.names.map(n => n.name) : [];
+
+  let html = `<h2 class="title">${esc(en[0] || s.scientific_name)}</h2>
+    <div class="subtitle"><i>${esc(s.scientific_name)}</i> ${esc(s.author || "")} ${esc(s.year_described || "")}
+      · ${esc(s.family)}${s.subfamily ? " · " + esc(s.subfamily) : ""}</div>`;
+
+  html += section("Venom & first aid", `
+    <p style="margin:0 0 10px">${badge(v)} ${v.big_four ? '<span class="chip">India\'s Big Four</span>' : ""}
+      ${v.expert_verified ? "" : '<span class="note">· not yet expert-checked</span>'}</p>
+    <p style="margin:0 0 10px"><b>${esc(v.advice)}</b></p>` + rows([
+      ["WHO medical category", val(v.who_medical_category_text)],
+      ["Fangs", val(v.fang_type)], ["Venom type", val(v.venom_types)], ["Note", val(v.note)],
+      ["Bite symptoms", val(v.bite_symptoms)],
+      ["First aid", val(v.first_aid) + (v.first_aid_is_general ? '<div class="note">General snakebite first aid (India\'s national guidelines), not specific to this snake.</div>' : "")],
+      ["Antivenom", v.antivenoms.length ? v.antivenoms.map(a =>
+          `${esc(a.product)}: <b>${esc(a.effectiveness === "not_effective" ? "NOT effective" : a.effectiveness)}</b>`).join("<br>")
+          : v.antivenom_note ? esc(v.antivenom_note) : none],
+    ]), "venom-box " + v.status);
+
+  const names = Object.entries(s.names).sort((a, b) => (a[0] === "en" ? -1 : b[0] === "en" ? 1 : a[1].language.localeCompare(b[1].language)));
+  html += section(`Names (${names.length} languages)`, names.length ? `<table><tr><th>Language</th><th>Names</th></tr>` +
+    names.map(([code, l]) => `<tr><td>${esc(l.language || code)}</td><td>${l.names.map(n =>
+      esc(n.name) + (n.transliteration ? ` <span class="note">(${esc(n.transliteration)})</span>` : "")).join(" · ")}</td></tr>`).join("") +
+    "</table>" : none);
+
+  html += section("How to identify", rows([
+    ["Key features", val(id.key_features)],
+    ["Maximum length", id.max_length_cm ? `${id.max_length_cm} cm` : none], ["Colours", val(id.colours)],
+    ["Pattern", val(id.pattern)], ["Pupil", val(id.pupil_shape)],
+    ["Scales", val(id.scale_texture)],
+    ["Looks like", id.lookalikes.length ? id.lookalikes.map(l =>
+      `<span class="look" data-slug="${esc(l.slug)}">${esc(l.english_name || l.scientific_name)}</span> ${badge(l.venom)}` +
+      (l.how_to_tell_apart ? `<br><span class="note">${esc(l.how_to_tell_apart)}</span>` : "")).join("<br>") : none],
+  ]));
+
+  html += section("Life", rows([
+    ["Active", val(life.activity)], ["Lives", val(life.lifestyle)], ["Habitats", val(life.habitats)],
+    ["Eats", val(life.diet)], ["Breeding", val(life.reproduction)],
+    ["Clutch size", life.clutch_size ? esc(life.clutch_size.filter(x => x != null).join("–")) : none],
+    ["Temperament", val(life.temperament)], ["Hunting", val(life.foraging_mode)],
+    ["Biome", val(life.biome)],
+    ["Elevation", life.elevation_m ? esc(life.elevation_m.filter(x => x != null).join("–")) + " m" : none],
+    ["Seen near homes", val(s.safety.seen_near_homes)], ["If you see one", val(s.safety.rescue_advice)],
+  ]));
+
+  let months = none;
+  if (w.records_by_month && w.records_by_month.some(x => x)) {
+    const max = Math.max(...w.records_by_month);
+    months = `<div class="months">${w.records_by_month.map(n =>
+      `<div class="bar" title="${n} records" style="height:${Math.max(2, n / max * 100)}%"></div>`).join("")}</div>
+      <div class="mlabels">${MONTHS.map(m => `<span>${m}</span>`).join("")}</div>
+      <div class="note">GBIF records per month (${w.records_by_month.reduce((a, b) => a + b, 0)} in total): when people found it, not a confirmed active season.</div>`;
+  }
+  if (w.active_months && w.active_months.length) {
+    const am = w.active_months.length === 12 ? "All year" : MONTHS[w.active_months[0] - 1] + " – " + MONTHS[w.active_months[w.active_months.length - 1] - 1];
+    months = `<div><b>${esc(am)}</b>${w.active_months_source && w.active_months_source.startsWith("gbif") ? ' <span class="note">(months most often recorded on GBIF)</span>' : ""}</div>` + (months === none ? "" : months);
+  }
+  html += section("Where it lives", rows([
+    ["In India", w.india.found_in_india ? "Yes" + (w.india.endemic_to_india ? " · found only in India" : "")
+                  + (w.india.on_official_checklist ? "" : ' · <span class="note">not on the 2025 official checklist</span>') : "No"],
+    ["Indian states", w.india.states.length ? '<div class="chips">' + w.india.states.map(st =>
+      `<span class="chip ${st.source === "gbif" ? "gbif" : ""}" title="source: ${esc(st.source)}">${esc(st.name)}</span>`).join("") +
+      '</div><div class="note">Blue-grey = added from GBIF records</div>' : none],
+    ["Countries", w.countries.length ? esc(w.countries.map(c => c.name + (c.status !== "native" ? ` (${c.status})` : "")).join(", ")) : none],
+    ["When found", months],
+  ]));
+
+  html += section("Law", rows([
+    ["Wildlife (Protection) Act", s.law.india_wildlife_act_schedule ? `Schedule ${esc(s.law.india_wildlife_act_schedule)}` : none],
+    ["CITES", s.law.cites_appendix ? `Appendix ${esc(s.law.cites_appendix)}` : none],
+  ]));
+
+  if (s.myths.length) html += section("Myths", s.myths.map(m => `<p><b>Myth:</b> ${esc(m.myth)}<br><b>Fact:</b> ${esc(m.fact)}</p>`).join(""));
+
+  html += section("Links", `<div class="links">${Object.entries(s.links).map(([k, u]) =>
+    `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(k.replace(/_/g, " "))}</a>`).join("")}</div>`);
+
+  const traits = s.sources.traits ? [...new Set(Object.values(s.sources.traits))].join(", ") : "";
+  html += section("Sources", `<div class="sources">
+    <b>Facts:</b> ${esc(s.sources.facts) || none}<br>
+    <b>Biology datasets:</b> ${esc(traits) || none}<br>
+    <b>Venom status from:</b> ${esc(s.sources.venom_status) || none}<br>
+    <b>Data completeness:</b> ${s.completeness != null ? Math.round(s.completeness * 100) + "%" : none}</div>`);
+
+  $("detail").innerHTML = html;
+  $("detail").scrollTop = 0;
+}
+
+let timer;
+$("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => search(true), 250); });
+for (const id of ["state", "venom", "lang", "india"]) $(id).addEventListener("change", () => search(true));
+$("more").addEventListener("click", () => search(false));
+$("items").addEventListener("click", e => { const it = e.target.closest(".item"); if (it) show(it.dataset.slug); });
+$("detail").addEventListener("click", e => { const l = e.target.closest(".look"); if (l) show(l.dataset.slug); });
+init().catch(err => { $("count").textContent = "Could not reach the API: " + err.message; });
+</script>
+</body>
+</html>

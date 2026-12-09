@@ -1,0 +1,10 @@
+[project]
+name = "indian-snake-database"
+version = "0.2.0"
+description = "Read-only API for the Indian Snake Database"
+requires-python = ">=3.12"
+dependencies = ["fastapi>=0.110"]
+
+[tool.vercel]
+# Lets Vercel find the FastAPI app (api/main.py, object "app") when this repo is deployed as an API project.
+entrypoint = "api.main:app"

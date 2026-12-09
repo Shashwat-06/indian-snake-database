@@ -1,0 +1,42 @@
+genus,venom_status,fang_type,note,source
+Rhabdophis,venomous,rear,Keelbacks. Venom from rear fangs; R. tigrinus and R. subminiatus bites have caused deaths. Treat as dangerous.,https://en.wikipedia.org/wiki/Rhabdophis
+Boiga,mildly_venomous,rear,Cat snakes. Rear-fanged; venom not medically significant to people.,https://en.wikipedia.org/wiki/Boiga_forsteni
+Ahaetulla,mildly_venomous,rear,Vine snakes. Rear-fanged; secretion considered not medically significant.,https://en.wikipedia.org/wiki/Ahaetulla
+Proahaetulla,mildly_venomous,rear,"Keeled vine snake. Sister genus of Ahaetulla (rear-fanged, mildly venomous); its own venom has not been studied, so it gets the more cautious Ahaetulla label.","Mallik et al. 2019, PLOS ONE 14(7): e0218851, doi:10.1371/journal.pone.0218851; https://en.wikipedia.org/wiki/Ahaetulla"
+Chrysopelea,mildly_venomous,rear,Flying snakes. Rear-fanged; mild venom for lizards.,https://en.wikipedia.org/wiki/Chrysopelea
+Psammodynastes,mildly_venomous,rear,Mock vipers. Rear-fanged with weak venom; mimic vipers.,https://www.helsinki.fi/en/news/evolution/viper-mimicking-snake-asia-unique-branch-reptile-evolutionary-tree
+Lycodon,likely_non_venomous,none,Wolf snakes. Non-venomous; many look like kraits.,https://en.wikipedia.org/wiki/Lycodon; https://www.britannica.com/animal/wolf-snake
+Dinodon,likely_non_venomous,none,Old name now merged into Lycodon (wolf snakes). Non-venomous.,https://www.wikiwand.com/en/articles/Dinodon (redirects to Lycodon)
+Dendrelaphis,likely_non_venomous,none,Bronzebacks. All species non-venomous and harmless to people.,https://en.wikipedia.org/wiki/Dendrelaphis
+Oligodon,likely_non_venomous,none,Kukri snakes. Sources describe individual species as non-venomous; no genus-wide statement found.,https://en.wikipedia.org/wiki/Oligodon_arnensis; https://en.wikipedia.org/wiki/Oligodon_taeniolatus; https://biosch.hku.hk/ecology/hkreptiles/snake/Oligodon_cinereus_cinereus.html
+Fowlea,likely_non_venomous,none,Keelbacks. F. piscator (checkered keelback) is non-venomous but bites readily; statement is for that species.,https://en.wikipedia.org/wiki/Fowlea_piscator
+Amphiesma,likely_non_venomous,none,"Striped keelback. Genus diagnosis: solid-toothed, non-venomous.","Guo et al. 2014, Zootaxa 3873(4): 425-440, doi:10.11646/zootaxa.3873.4.5"
+Atretium,likely_non_venomous,none,"Olive keelback (one species). Common, harmless water snake.",https://en.wikipedia.org/wiki/Atretium
+Ptyas,likely_non_venomous,none,"Rat snakes. Some Old World rat snakes have tiny amounts of venom, negligible to people.",https://en.wikipedia.org/wiki/Rat_snake; https://eol.org/pages/35519/articles
+Coelognathus,likely_non_venomous,none,Trinket snakes (rat snakes). Non-venomous.,https://en.wikipedia.org/wiki/Coelognathus_radiatus; https://en.wikipedia.org/wiki/Rat_snake
+Elaphe,likely_non_venomous,none,Rat snakes. Non-venomous.,https://www.britannica.com/animal/rat-snake
+Euprepiophis,likely_non_venomous,none,Rat snakes. Genus of non-venomous colubrids.,https://en.wikipedia.org/wiki/Euprepiophis
+Gonyosoma,likely_non_venomous,none,"Green rat snakes. Listed among rat snakes, which pose no threat to people.",https://en.wikipedia.org/wiki/Rat_snake
+Oreocryptophis,likely_non_venomous,none,"Red bamboo rat snake. Listed among rat snakes, which pose no threat to people.",https://en.wikipedia.org/wiki/Oreocryptophis; https://en.wikipedia.org/wiki/Rat_snake
+Sibynophis,likely_non_venomous,none,Many-toothed / black-headed snakes. Non-venomous genus.,https://en.wikipedia.org/wiki/Sibynophis; https://en.wikipedia.org/wiki/Sibynophiinae
+Calamaria,likely_non_venomous,none,"Reed snakes. Usually considered harmless, but one bite record suggests caution.",https://singapore.biodiversity.online/taxo4254/mainSpace/Calamaria%20schlegeli.html
+Lytorhynchus,likely_non_venomous,none,Sand snakes. L. diadema listed as non-venomous by WCH Clinical Toxinology Resources; statement is for that species.,https://en.wikipedia.org/wiki/Lytorhynchus_diadema
+Wallophis,likely_non_venomous,none,"Indian smooth snake (one species). Rare, harmless.",https://en.wikipedia.org/wiki/Wallophis
+Plagiopholis,likely_non_venomous,none,Mountain snakes. No enlarged teeth; no bites to people known.,https://en.wikipedia.org/wiki/Pseudoxenodontinae
+Pseudoxenodon,mildly_venomous,rear,Bamboo snakes / false cobras. P. macrops is described as mildly venomous and rear-fanged; venom potency unknown.,https://en.wikipedia.org/wiki/Pseudoxenodon_macrops; https://en.wikipedia.org/wiki/Pseudoxenodontinae
+Platyceps,mildly_venomous,,Racers. A WCH toxinology review lists P. rhodorachis as able to cause significant local effects with a long bite.,"Weinstein et al., Toxicon (WCH hazard levels for non-front-fanged colubroids): https://www.ndm.ox.ac.uk/publications/394096"
+Thamnophis,mildly_venomous,rear,Garter snakes (Americas). Mild venom from Duvernoy's gland; not dangerous to people.,https://en.wikipedia.org/wiki/Common_garter_snake; https://cpw.state.co.us/species/terrestrial-garter-snake
+Trachischium,,,,
+Hebius,,,,
+Smithophis,,,,
+Herpetoreas,,,,
+Gongylosoma,,,,
+Trimerodytes,,,,
+Spalerosophis,,,,
+Sahyadriophis,,,,
+Rhabdops,,,,
+Anguiculus,,,,
+Wallaceophis,,,,
+Liopeltis,,,,
+Dryocalamus,,,,
+Archelaphe,,,,
