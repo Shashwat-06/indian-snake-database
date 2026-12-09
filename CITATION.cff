@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this data or code, please cite it as below, and also credit the underlying sources listed in the README."
+message: "If you use this data or code, you must credit it (data licence CC BY-SA 4.0). Please cite it as below, and also credit the underlying sources listed in the README."
 title: "Indian Snake Database"
 abstract: "An open, cited database of India's 376 snake species (built on a world list of 4,251 species): identification, venom and safety information, behaviour, distribution by Indian state, and names in Indian languages. Every fact cites its source."
 type: dataset
@@ -10,6 +10,7 @@ version: "0.2.0"
 date-released: "2026-12-09"
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/Shashwat-06/indian-snake-database"
+url: "https://indian-snakes.vercel.app"
 keywords:
   - snakes
   - India

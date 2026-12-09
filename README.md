@@ -1,38 +1,79 @@
-# Indian Snake Database
+# 🐍 Indian Snake Database
 
-An open, cited database of **India's 376 snake species**, built on a world list of **all 4,251 snake species**.
-It covers how to identify each snake, how it lives, where in India it is found, whether it is venomous, look-alikes,
-and names in Indian languages. Every fact cites its source.
+**An open, cited database of India's 376 snake species**: how to identify them, which are venomous, look-alikes,
+where in India they live, and what people call them in Indian languages. It's built on a world list of all
+4,251 snake species, and every fact cites its source.
 
-The database is one SQLite file (`snakes.db`). It comes with a Next.js website, a small read-only web API (FastAPI), a simple data
-viewer, and the editable spreadsheets that the database is built from.
+[![Website](https://img.shields.io/badge/website-indian--snakes.vercel.app-1f4d3a)](https://indian-snakes.vercel.app)
+[![API](https://img.shields.io/badge/API-docs-3d7a57)](https://indian-snakes-api.vercel.app/docs)
+[![Data licence: CC BY-SA 4.0](https://img.shields.io/badge/data-CC%20BY--SA%204.0-lightgrey)](LICENSE-DATA.md)
+[![Code licence: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+[![Status: in development](https://img.shields.io/badge/status-in%20development-orange)](#known-gaps-and-roadmap)
 
-> **🚧 This project is still in development (v0.2, December 2026).** Many details are still missing, because no
-> source we could use records them yet. Missing data is left empty, never guessed. See
-> [How complete is it?](#how-complete-is-it). Want to help, use the data, or collaborate?
-> [Get in touch](#author-and-contact).
+**🌐 Website:** https://indian-snakes.vercel.app · **🔌 API:** https://indian-snakes-api.vercel.app ·
+**📦 Data:** [`snakes.db`](snakes.db) and [`data/curated/`](data/curated)
 
-**Contents:** [Safety](#safety) ·
-[What's inside](#whats-inside) · [How complete is it?](#how-complete-is-it) · [Quick start](#quick-start) ·
-[Website](#the-website) · [Deploying](#deploying-website-and-api) · [The rules](#how-the-data-was-collected-the-rules) ·
+![The home page: find snakes by state and danger level](docs/images/home.png)
+
+> **🚧 Still in development (v0.2, December 2026).** Some details are missing because no source we could use
+> records them yet. Missing data is left empty, never guessed. The venom data is awaiting expert review.
+> Want to help, use the data, or collaborate? [Get in touch](#author-and-contact).
+
+**Contents:** [Safety](#safety) · [Credit required](#using-this-project-credit-required) ·
+[What's inside](#whats-inside) · [How it fits together](#how-it-fits-together) · [Website](#the-website) ·
+[API](#the-api) · [Use the data offline](#use-the-data-offline) · [How complete is it?](#how-complete-is-it) ·
+[The rules](#how-the-data-was-collected-the-rules) · [Run it yourself](#run-it-yourself) ·
 [Contributing](#contributing) · [Licence](#licence) · [How to cite](#how-to-cite) · [Contact](#author-and-contact) ·
-[Sources](#sources-and-citations)
+[Sources](#appendix-sources-and-data-decisions)
 
 ---
 
 <a id="safety"></a>
 
-## ⚠️ Safety first: read this before using the venom data
+## ⚠️ Safety first
 
-- **This is not medical advice.** After any snakebite, go to the nearest hospital that has anti-snake venom (ASV)
-  straight away. In India, call **108** (ambulance) or **112**. Don't wait to identify the snake.
-- The venom and safety data (venom status, venom types, bite symptoms, look-alikes) is **not yet checked by a snake
-  expert**. Every species has `venom_verified = 0`. An expert review is under way.
-- `venom_status` is cautious by design. Nothing is ever marked `non_venomous`. Snakes we are unsure about are
-  `unknown`, and apps should show them as **"Unsure: treat as venomous."**
+- **This is not medical advice.** After any snakebite, go straight to the nearest hospital that has anti-snake venom
+  (ASV). In India, call **108** (ambulance) or **112**. Don't wait to identify the snake.
+- The venom and safety data (venom status, venom types, bite symptoms, look-alikes) **has not yet been checked by a
+  snake expert**. Every species has `venom_verified = 0`. An expert review has been requested.
+- Nothing is ever marked `non_venomous`. Snakes we're unsure about are `unknown`, and apps should show them as
+  **"Unsure: treat as venomous."**
 - Indian polyvalent ASV is made against the "Big Four" (spectacled cobra, common krait, Russell's viper, saw-scaled
-  viper). It does **not** work for every venomous snake. For example, it works poorly against hump-nosed and Western
-  Ghats pit vipers (see the references below).
+  viper). It does **not** work well for every venomous snake, for example hump-nosed and Western Ghats pit vipers
+  (references in the appendix).
+
+---
+
+## Using this project? Credit required
+
+This project is free and open. If you use **the data** (the database, spreadsheets, website text or API responses) in
+an app, website, paper, report, dataset or AI model, you **must credit it**. That's a condition of the
+[CC BY-SA 4.0](LICENSE-DATA.md) licence.
+
+**1. Show this credit line** (or equivalent) where people will see it, such as an app's About screen, a website
+footer, a paper's data section, or a dataset's description:
+
+> Data: Indian Snake Database by Shashwat (https://github.com/Shashwat-06/indian-snake-database), licensed CC BY-SA 4.0.
+
+As HTML:
+
+```html
+Data: <a href="https://github.com/Shashwat-06/indian-snake-database">Indian Snake Database</a> by Shashwat,
+licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+```
+
+**2. Credit the original sources too**, especially The Reptile Database (CC BY 4.0) and GBIF. The required credit
+lines are in [Credit lines](#credit-lines-required-by-cc-by-40) and at the API's
+[`/credits`](https://indian-snakes-api.vercel.app/credits) endpoint.
+
+**3. Say if you changed the data, and share changed data under CC BY-SA 4.0.**
+
+**Using the code?** It's MIT-licensed, so keep the copyright notice (`Copyright (c) 2026 Shashwat`) in copies.
+
+**Writing a paper?** Cite the repository (see [How to cite](#how-to-cite)). GitHub's **"Cite this repository"**
+button gives APA and BibTeX.
+
+The API reminds users too: every response carries `X-Data-License: CC-BY-SA-4.0` and `X-Attribution` headers.
 
 ---
 
@@ -41,32 +82,31 @@ viewer, and the editable spreadsheets that the database is built from.
 | | |
 |---|---|
 | Snake species (world) | 4,251 in 33 families (The Reptile Database, Oct 2026) |
-| Species recorded in India | 376 (357 on the official ZSI 2025 checklist; 19 flagged for review) |
-| Old / alternative scientific names | 16,306 (useful for matching photo datasets) |
-| Subspecies | 1,148 |
+| Species recorded in India | **376** (357 on the official ZSI 2025 checklist; 19 under review) |
+| Venom status (India) | 4 highly venomous · 85 venomous · 70 mildly venomous · 42 unknown · 175 probably harmless |
+| Found only in India | 170 species |
+| Names in Indian languages | 591 names for 185 Indian species, in 22 languages (unverified) |
 | English common names | 3,153 species (328 of the Indian species) |
-| Names in Indian languages | 591 names for 185 Indian species, in 18 languages (all still unverified) |
-| Species-to-state records in India | 1,216 |
-| Look-alike pairs | 207 |
-| Snake myths with the facts | 6 |
-| Researched facts (`species_facts.csv`) | 38 columns for each of the 376 Indian species, each row cited |
-
-Venom status of the 376 Indian species: 4 highly venomous, 85 venomous, 70 mildly venomous, 175 likely non-venomous,
-42 unknown (treat as venomous).
+| Old / alternative scientific names | 16,306 (useful for matching photo datasets) |
+| Species-to-state records in India | 1,216 across 33 states and union territories |
+| Look-alike pairs | 207 (169 with their own comparison page on the website) |
+| Researched facts | 38 columns for each Indian species (`data/curated/species_facts.csv`), every row cited |
 
 ### Fields for each Indian snake
 
 | Group | Fields |
 |---|---|
 | Identification | key features, maximum length, colours, pattern, pupil shape, scale texture, look-alikes |
-| Venom & safety | venom status, fang type, venom types, bite symptoms, medically important (WHO), antivenom coverage, first-aid notes |
-| Behaviour & life | day/night activity, lifestyle (burrowing, tree-living…), habitats, biome, diet, foraging mode, reproduction, clutch size, temperament, seen near homes |
+| Venom & safety | venom status, fang type, venom types, bite symptoms, medical importance (WHO), antivenom coverage, first aid |
+| Behaviour & life | day/night activity, lifestyle (burrowing, tree-living…), habitats, biome, diet, reproduction, clutch size, temperament, seen near homes |
 | Where & when | Indian states, elevation range, months most often recorded (GBIF) |
 | Law | Wildlife (Protection) Act schedule, CITES appendix |
 | Names | English and Indian-language names (with transliteration where known), old scientific names |
 | Provenance | `sources` (every fact's source), `trait_sources`, `verified`, `verified_by` |
 
-Value lists used in the spreadsheets:
+<details>
+<summary>Value lists used in the spreadsheets</summary>
+
 - **pattern**: `uniform`, `banded`, `blotched`, `striped` (combined with `/`, e.g. `banded/blotched`)
 - **pupil_shape**: `round`, `vertical`, `horizontal` · **scale_texture**: `smooth`, `keeled`
 - **activity**: `diurnal`, `nocturnal`, `crepuscular`, `cathemeral` (active day and night)
@@ -76,57 +116,111 @@ Value lists used in the spreadsheets:
 - **india_states**: two-letter codes (`KL` Kerala, `TS` Telangana, `LA` Ladakh, `AN` Andaman & Nicobar …, see `scripts/geo.py`)
 - **lookalikes**: `Scientific name: how to tell them apart`, separated by ` | `
 
----
-
-## How complete is it?
-
-For the 376 Indian species, the researched-facts spreadsheet (`data/curated/species_facts.xlsx`) is colour-coded:
-
-- **Red box**: empty, but a source might have it. Still to research. **688 red boxes.**
-- **Yellow box**: empty because no source we know has it. These are mostly rare, little-known species: fewer than 5
-  GBIF records and no Wikipedia or Wall account. Foraging mode is always yellow. Active months are yellow with fewer
-  than 20 GBIF records. **1,839 yellow boxes.**
-- At the start of the project there were 5,646 red boxes.
-
-| Field | Filled | Field | Filled |
-|---|---|---|---|
-| key features | 98% | habitats | 92% |
-| fang type | 98% | reproduction | 92% |
-| Indian states | 97% | pupil shape | 90% |
-| max length | 96% | pattern | 89% |
-| colours | 96% | scale texture | 87% |
-| lifestyle | 94% | biome | 83% |
-| activity | 82% | elevation (max) | 71% |
-| diet | 67% | clutch size | 50% |
-| temperament | 42% | look-alikes | 38% |
-| bite symptoms | 28% | seen near homes | 22% |
-| venom types | 20% | months most recorded | 17% |
-
-What each snake is still missing is listed in **`data/curated/missing_data.xlsx`** (one row per snake, plus a
-by-field summary). What an empty box means:
-
-- **Empty never means "no" or "none".** An empty *seen near homes* means no source says, not that the snake avoids
-  homes. An empty *venom types* means not studied, not harmless. An empty *look-alikes* means none recorded yet.
-- **Indian states** are confirmed records only (published sources, plus GBIF with at least two records per state).
-  A snake may live in more states than listed.
-- **Months most recorded** come from GBIF records and show when people find the snake, not a confirmed active season.
-- **Names** in Indian languages are all unverified until native speakers check them.
-- **Venom and safety data** has not yet been checked by an expert (`venom_verified = 0` for every species).
-- **Look-alikes** that name a group instead of a species (e.g. "cobras", "kraits", "earthworms") are kept in
-  `species_facts.csv`. They aren't in the database's `lookalikes` table, which only links one species to another.
-- **Biome** values are coded categories taken from the trait datasets, not read from text descriptions.
-
-**Indian-language names** are the biggest gap. 185 of the 376 species have at least one name, but most of them only in
-Tamil, Bengali or Malayalam. Many recently described species have no local name at all.
+</details>
 
 ---
 
-## Quick start
+## How it fits together
 
-### 1. Just use the data
+```mermaid
+flowchart LR
+    subgraph S["Sources (all cited)"]
+        RDB["The Reptile Database"]
+        TR["SquamBase / ReptTraits"]
+        ZSI["ZSI India checklist 2025"]
+        WD["Wikidata"]
+        GB["GBIF records"]
+        LIT["Papers, books, WHO, MoHFW"]
+    end
+    subgraph C["Hand-curated spreadsheets"]
+        F["species_facts.csv"]
+        N["india_names_worklist.csv"]
+        V["venom_genus_rules.csv"]
+    end
+    LIT --> F
+    LIT --> N
+    LIT --> V
+    RDB & TR & ZSI & WD & GB --> B["Build scripts<br/>scripts/01–11"]
+    F & N & V --> B
+    B --> DB[("snakes.db<br/>SQLite")]
+    DB --> API["FastAPI<br/>indian-snakes-api.vercel.app"]
+    DB --> J["JSON export<br/>web/data/"]
+    J --> WEB["Next.js static site<br/>indian-snakes.vercel.app"]
+```
+
+- **Spreadsheets** are where people add facts and names, with a source for each.
+- **Build scripts** combine the spreadsheets with the open datasets into one SQLite file, `snakes.db`.
+- **The website** is generated from a JSON export of the database: plain static pages, with no server and no database
+  at runtime.
+- **The API** reads `snakes.db` directly and is read-only.
+
+---
+
+## The website
+
+**https://indian-snakes.vercel.app**: a fast, mobile-friendly way to browse the data.
+
+| Snake page | Compare look-alikes |
+|---|---|
+| ![A snake page: at a glance, safety, identification, look-alikes](docs/images/snake-page.png) | ![Two look-alike snakes compared side by side](docs/images/compare.png) |
+
+- **Find snakes near you:** pick your state and a danger level (Dangerous, Mildly venomous, Unknown, Probably
+  harmless) and get a list with the most dangerous first. Filters are saved in the link, so you can share a view
+  like [all dangerous snakes in Kerala](https://indian-snakes.vercel.app/?state=KL&danger=danger).
+- **Search any name in any language**: English, scientific, old scientific names, Hindi, Tamil, Bengali and more.
+- **One page per snake**, safety first: an "at a glance" strip, then bite symptoms, first aid and antivenom, how to
+  identify it, look-alikes, how it lives, where in India (with a month-by-month records chart), names in every
+  language, law, and every source. Missing details say "Not recorded yet" rather than being hidden.
+- **Compare look-alikes side by side** (169 pairs), e.g.
+  [spectacled vs monocled cobra](https://indian-snakes.vercel.app/compare/naja-kaouthia--naja-naja/).
+- **First-aid page** (do's and don'ts, myths and facts), a **States** page, a **Languages** page, and a
+  **Data & API** page with downloads and the credit line.
+- **On phones**, a floating **Call 108** button and a snakebite banner are always visible.
+
+<p align="center"><img src="docs/images/mobile.png" alt="Snake page on a phone" width="300"></p>
+
+---
+
+## The API
+
+**Base URL:** `https://indian-snakes-api.vercel.app` · **Interactive docs:** https://indian-snakes-api.vercel.app/docs
+
+Free, read-only and JSON. Browsers can call it from any website (CORS is open).
+
+| Endpoint | What it gives |
+|---|---|
+| [`GET /snakes`](https://indian-snakes-api.vercel.app/snakes?state=KL&limit=5) | List or search snakes. Filters: `q` (any name, any language), `state` (e.g. `KL`), `venom`, `family`, `india_only`, `lang` (also return names in that language), `limit`, `offset`. Dangerous snakes first. |
+| [`GET /snakes/{key}`](https://indian-snakes-api.vercel.app/snakes/naja-naja) | Everything about one snake. `key` = slug (`naja-naja`), scientific name, or an old scientific name |
+| [`GET /states`](https://indian-snakes-api.vercel.app/states) | States and union territories, with the number of snakes recorded in each |
+| [`GET /languages`](https://indian-snakes-api.vercel.app/languages) | Languages, and how many snakes have a name in each |
+| [`GET /myths`](https://indian-snakes-api.vercel.app/myths) | Common snake myths, with the facts |
+| [`GET /credits`](https://indian-snakes-api.vercel.app/credits) | Data sources and the credit lines you must show |
+
+```bash
+curl "https://indian-snakes-api.vercel.app/snakes?state=KL&venom=highly_venomous"
+```
+
+```js
+const res = await fetch("https://indian-snakes-api.vercel.app/snakes/naja-naja");
+const cobra = await res.json();
+console.log(cobra.venom.label, cobra.venom.advice);
+```
+
+```python
+import requests
+snakes = requests.get("https://indian-snakes-api.vercel.app/snakes", params={"q": "नाग"}).json()
+print([s["scientific_name"] for s in snakes["results"]])
+```
+
+**Rules for apps using the API:** show the `venom.advice` text with every venom label. Show "Unknown" and "Probably
+harmless" snakes as "treat as venomous if unsure". Credit the project (see [above](#using-this-project-credit-required)).
+
+---
+
+## Use the data offline
 
 `snakes.db` is a normal SQLite file. Open it with [DB Browser for SQLite](https://sqlitebrowser.org/), Python, or any
-SQLite library:
+SQLite library. It's small enough to ship inside a phone app for offline use.
 
 ```bash
 sqlite3 snakes.db "SELECT scientific_name, venom_status FROM species WHERE in_india = 1 LIMIT 10;"
@@ -145,111 +239,11 @@ FROM vernacular_names v JOIN species s ON s.id = v.species_id
 WHERE v.lang = 'ta';
 ```
 
-If you prefer spreadsheets, use `data/curated/species_facts.xlsx` (facts) and
-`data/curated/india_names_worklist.xlsx` (names).
+If you prefer spreadsheets, use [`species_facts.xlsx`](data/curated/species_facts.xlsx) (facts) and
+[`india_names_worklist.xlsx`](data/curated/india_names_worklist.xlsx) (names).
 
-### 2. Run the API on your computer
-
-The API only **reads** `snakes.db` and can never change it.
-
-```bash
-pip3 install -r api/requirements.txt
-uvicorn api.main:app --reload
-```
-
-Then open **http://127.0.0.1:8000/app** for the data viewer (search, filters, one page per snake), or
-**http://127.0.0.1:8000/docs** to try every endpoint.
-
-| Endpoint | What it gives |
-|---|---|
-| `GET /snakes` | List or search snakes. Filters: `q` (any name, any language), `state` (e.g. `KL`), `venom`, `family`, `india_only`, `lang` (also return names in that language), `limit`, `offset`. Dangerous snakes come first. |
-| `GET /snakes/{key}` | Everything about one snake. `key` = slug (`naja-naja`), scientific name, or an old scientific name |
-| `GET /states` | Indian states with the number of snakes recorded in each |
-| `GET /languages` | Languages, and how many snakes have a name in each |
-| `GET /myths` | Common snake myths with the facts |
-| `GET /credits` | Data sources and required credit lines (show these in any app) |
-
-Safety rules built into the API: venom labels always come with advice, and "unknown" and "probably harmless" both tell
-the user to treat the snake as venomous if unsure. Nothing is shown as "harmless" unless an expert has verified it.
-
----
-
-## The website
-
-`web/` is a small **Next.js** website for browsing the data:
-
-- search by any name in any language
-- filters for state, venom status and family
-- one page per snake: safety first, then how to identify it, look-alikes, how it lives, where in India, names,
-  law and sources
-- a page each for states, languages, snakebite first aid, and about
-
-Every page is generated ahead of time from JSON files in `web/data/` (made by `scripts/10_export_web.py`), so the
-live site is plain static files with no server and no database.
-
-```bash
-cd web
-npm install
-npm run dev        # http://localhost:3000
-npm run build      # static site in web/out/
-```
-
-After changing the data, refresh the website's JSON (needs Python only):
-
-```bash
-python3 scripts/10_export_web.py snakes.db web/data
-```
-
-The author name, contact links and repository URL used on the site are in `web/lib/site.ts`.
-
----
-
-## Deploying (website and API)
-
-**Website (recommended, free):** on [Vercel](https://vercel.com), choose *Add New → Project*, import this GitHub
-repository, and set **Root Directory = `web`**. Vercel detects Next.js; leave the defaults and deploy. Every push to
-GitHub redeploys the site. The output is static, so it also works on GitHub Pages, Netlify or Cloudflare Pages
-(publish the `web/out` folder).
-
-**API (optional):** the website doesn't need it. Deploy it only if other apps or developers want live JSON.
-Create a **second** Vercel project from the same repository with **Root Directory = `.`** (the repository root) and
-Framework Preset **FastAPI**. Vercel reads `pyproject.toml`, which points to `api.main:app`. The API only reads
-`snakes.db`, so a serverless host is fine. Then open `https://<your-api>.vercel.app/docs`.
-
-Notes:
-- Check your host's plan terms: Vercel's free Hobby plan, for example, is meant for personal, non-commercial projects.
-- Hosts that sleep when idle (e.g. Render's free tier) make the first request slow. The static website avoids that.
-
----
-
-## Folder layout
-
-```
-indian-snake-database/
-├── snakes.db                  ← the database (SQLite, one file; can ship inside a phone app for offline use)
-├── schema.sql                 ← all tables and fields
-├── api/                       ← read-only web API (FastAPI): main.py = endpoints, queries.py = database reads,
-│                                web/index.html = data viewer at /app
-├── scripts/                   ← build pipeline (see "Rebuild the database"); 10 = export website JSON,
-│                                11 = make the public database copy
-├── web/                       ← Next.js website (web/data/ = exported JSON, web/lib/site.ts = author & links)
-├── data/
-│   ├── curated/species_facts.csv / .xlsx       ← researched facts, one row per Indian snake (edit the CSV)
-│   ├── curated/india_names_worklist.csv / .xlsx ← names: 376 Indian snakes × 18 languages (edit the CSV)
-│   ├── curated/venom_genus_rules.csv            ← venom status genus by genus, each rule cited
-│   ├── curated/missing_data.xlsx                ← what each snake is still missing (red / yellow)
-│   ├── traits/      ← SquamBase trait dataset (input; ReptTraits must be downloaded, see below)
-│   ├── zsi/         ← snake table from India's official reptile checklist (input)
-│   ├── wikidata/    ← Wikidata download (input)
-│   ├── gbif/        ← GBIF records summary (input)
-│   └── interim/     ← generated files and lists of gaps
-├── README.md, CONTRIBUTING.md, CITATION.cff
-├── LICENSE                    ← MIT (code)
-├── LICENSE-DATA.md            ← CC BY-SA 4.0 (data)
-└── pyproject.toml             ← lets Vercel run the API
-```
-
-### Main tables
+<details>
+<summary>Main tables in <code>snakes.db</code></summary>
 
 - `species`: one row per species, with names, classification, venom and medical data, appearance, behaviour,
   distribution, law, India-specific fields and a completeness score
@@ -258,55 +252,138 @@ indian-snake-database/
 - `species_countries` (native / introduced), `species_india_states`
 - `lookalikes`: pairs of species that are easily confused, with how to tell them apart
 - `antivenoms`, `species_antivenoms`: which Indian antivenom covers which snake (only where a study says so)
-- `myths`: common snake myths with the facts
+- `myths`: common snake myths, with the facts
 - `external_ids`: Reptile Database, Wikidata, iNaturalist, GBIF, NCBI, ITIS and IUCN IDs
 - `sources`: where data came from, with credit lines
-- `curation_notes`: internal working notes. Empty in the public copy (see step 11).
+- `curation_notes`: internal working notes (empty in the public copy)
+
+</details>
+
+---
+
+## How complete is it?
+
+Share of the 376 Indian species with each detail filled in:
+
+| Field | Filled | Field | Filled |
+|---|---|---|---|
+| Key features | 99% | Pattern | 89% |
+| Fang type | 98% | Scale texture | 88% |
+| Indian states | 97% | Biome | 83% |
+| Maximum length | 97% | Day/night activity | 82% |
+| Colours | 97% | Elevation | 71% |
+| Lifestyle | 95% | Diet | 67% |
+| Habitats | 93% | Clutch size | 50% |
+| Reproduction | 92% | Names in an Indian language | 49% |
+| Pupil shape | 90% | Behaviour | 43% |
+| Look-alikes (linked) | 35% | Bite symptoms | 29% |
+| Seen near homes | 22% | Venom types | 20% |
+
+In [`species_facts.xlsx`](data/curated/species_facts.xlsx) every empty box is colour-coded, and
+[`missing_data.xlsx`](data/curated/missing_data.xlsx) lists them snake by snake:
+
+- 🟥 **Red (688 boxes):** empty, but a published source might have it. Still to research.
+- 🟨 **Yellow (1,839 boxes):** empty because no source we know has it. These are mostly rare, little-known species.
+- At the start of the project there were 5,646 red boxes.
+
+**What an empty box means:**
+- **Empty never means "no" or "none".** An empty *seen near homes* means no source says, not that the snake avoids
+  homes. An empty *venom types* means not studied, not harmless.
+- **Indian states** are confirmed records only (published sources, plus GBIF with at least two records per state).
+  A snake may live in more states than listed.
+- **Months most recorded** come from GBIF records: when people find the snake, not a confirmed active season.
+- **Names** in Indian languages are unverified until native speakers check them.
+- **Look-alikes** that name a group instead of a species (e.g. "cobras", "earthworms") are kept in
+  `species_facts.csv`, but not in the database's species-to-species `lookalikes` table.
+- **Biome** values are coded categories from the trait datasets, not read from text.
 
 ---
 
 ## How the data was collected (the rules)
 
-1. **No guessing.** A box is filled only when a real source states the fact for that species. If we aren't sure, the
-   box stays empty.
+1. **No guessing.** A box is filled only when a real source states the fact for that species. Not sure? It stays empty.
 2. **Everything is cited.** Each row's `sources` column names the paper, book or page, and what it was used for.
-   The full list of sources is [below](#sources-and-citations).
-3. **Facts only, our own words.** No text, tables or images are copied from books, papers or websites. Descriptions
-   are rewritten.
+3. **Facts only, in our own words.** No text, tables or images are copied from books, papers or websites.
 4. **Merging only fills empty boxes.** Nothing that's already filled is overwritten.
-5. **Datasets win over books when they disagree.** Values from ReptTraits or SquamBase are kept, and the disagreement
-   is listed below for expert review.
+5. **Datasets win over books when they disagree.** Values from ReptTraits or SquamBase are kept, and the
+   disagreement is listed in the appendix for expert review.
 6. **Group-level facts are labelled.** A fact a source states for a whole genus or family (e.g. "all shieldtails give
    birth to live young") is used only in an empty box, and tagged `[group-level]` in `sources`.
-7. **Taxonomy is respected.** Old book names are matched to today's species only where that species hasn't been split
+7. **Taxonomy is respected.** Old book names are matched to today's species only where the species hasn't been split
    since. A description of a parent species is never copied to a species split from it.
-8. **Only openly licensed sources**, so that anyone can reuse the data. iNaturalist observations and IUCN Red List
+8. **Only openly licensed sources**, so anyone can reuse the data. iNaturalist observations and IUCN Red List
    assessments aren't used, because their terms restrict reuse. GBIF records are used only when licensed CC0 or CC BY.
 
 ---
 
-## Contributing
+## Run it yourself
 
-Corrections and new facts are welcome, especially from herpetologists, snake rescuers and native speakers.
-Full guide: **[CONTRIBUTING.md](CONTRIBUTING.md)**. In short:
+### Folder layout
 
-- **Facts:** add them to `data/curated/species_facts.csv`, in empty boxes only, and add your source to that row's
-  `sources`. Use the value lists above.
-- **Names:** add them to `data/curated/india_names_worklist.csv`, in the language's own script. Separate several names
-  with `;`. Optionally add how it sounds after `|`, e.g. `நல்ல பாம்பு|Nalla paambu`. All names start unverified;
-  ideally a name is confirmed by two native speakers (one a snake rescuer from that state).
-- **Venom data:** corrections from experts go into `verified` / `verified_by`, and are credited by name.
-- Please open an issue first for anything big (new columns, taxonomy changes).
+```
+indian-snake-database/
+├── snakes.db                  ← the database (SQLite, one file)
+├── schema.sql                 ← all tables and fields
+├── api/                       ← read-only API (FastAPI): main.py = endpoints, queries.py = database reads,
+│                                web/index.html = simple data viewer at /app
+├── web/                       ← Next.js website (web/data/ = exported JSON, web/lib/site.ts = name, links, author)
+├── scripts/                   ← build pipeline: 01–09 build the database, 10 exports the website's JSON,
+│                                11 makes the public database copy
+├── data/
+│   ├── curated/               ← species_facts, india_names_worklist, venom_genus_rules (.csv to edit, .xlsx to read),
+│   │                            missing_data.xlsx
+│   ├── traits/                ← SquamBase trait dataset (input; ReptTraits must be downloaded, see below)
+│   ├── zsi/ wikidata/ gbif/   ← other input data
+│   └── interim/               ← generated files and lists of gaps
+├── docs/images/               ← screenshots used in this README
+├── README.md · CONTRIBUTING.md · CITATION.cff · NOTICE
+├── LICENSE                    ← MIT (code)
+├── LICENSE-DATA.md            ← CC BY-SA 4.0 (data)
+└── pyproject.toml             ← lets Vercel run the API
+```
 
----
+### Website on your computer
 
-## Rebuild the database
-
-Needs Python 3 and `pip3 install openpyxl`. Run from the repository root. Write to a temporary file first,
-then copy it over `snakes.db`:
+Needs Node.js 20 or newer.
 
 ```bash
-python3 scripts/01_parse_reptiledb.py ~/Downloads data/interim/snakes_parsed.json   # only when a new Reptile Database release comes out
+cd web
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # static site in web/out/
+```
+
+### API on your computer
+
+```bash
+pip3 install -r api/requirements.txt
+uvicorn api.main:app --reload     # run from the repository root
+```
+
+Open http://127.0.0.1:8000/docs to try every endpoint, or http://127.0.0.1:8000/app for a simple data viewer.
+
+### Deploy your own copy on Vercel
+
+Both parts deploy from the same GitHub repository as **two Vercel projects**:
+
+| | Website | API |
+|---|---|---|
+| Vercel: Add New → Project → import the repo | ✓ | ✓ (import the same repo again) |
+| Root Directory | `web` | `./` (repository root) |
+| Framework Preset | Next.js (detected) | FastAPI |
+| How it finds the app | `web/package.json` | `pyproject.toml` → `api.main:app` |
+
+Every `git push` redeploys both. The website is static, so it can also go on GitHub Pages, Netlify or Cloudflare
+Pages (publish `web/out`). Check your host's plan terms: Vercel's free Hobby plan, for example, is meant for
+personal, non-commercial projects. If you deploy a copy, keep the credit line (see
+[Credit required](#using-this-project-credit-required)).
+
+### Rebuild the database
+
+Needs Python 3 and `pip3 install openpyxl`. Run from the repository root:
+
+```bash
+python3 scripts/01_parse_reptiledb.py ~/Downloads data/interim/snakes_parsed.json   # only for a new Reptile Database release
 python3 scripts/02_build_db.py data/interim/snakes_parsed.json schema.sql /tmp/snakes.db
 python3 scripts/04_import_wikidata.py /tmp/snakes.db data/wikidata/wikidata_snakes.json
 python3 scripts/06_import_traits.py /tmp/snakes.db data/traits
@@ -316,67 +393,94 @@ python3 scripts/11_make_public_db.py /tmp/snakes.db snakes.db   # public copy, i
 python3 scripts/10_export_web.py snakes.db web/data              # refresh the website's data
 ```
 
-Step 06 also needs **ReptTraits v1-2** (`data/traits/ReptTraits dataset v1-2.xlsx`). It isn't included here because
-its licence isn't stated. Download it from https://doi.org/10.6084/m9.figshare.24572683 first.
-
+- Step 06 also needs **ReptTraits v1-2** (`data/traits/ReptTraits dataset v1-2.xlsx`). It isn't included because its
+  licence isn't stated. Download it from https://doi.org/10.6084/m9.figshare.24572683 first.
 - `03_fetch_wikidata.py` and `08_fetch_gbif.py` download fresh Wikidata names/IDs and GBIF records (they need
   internet; run them only to refresh those files).
-- `05_names_worklist.py` refreshes the names spreadsheet with every name in the database. It won't overwrite names
-  that haven't been saved.
-- Step 01 expects `reptile_checklist_2026_10.xlsx`, `reptile_synonyms_2026_06.xlsx` and
-  `reptile_database_2020_04/reptile_database_2020_04.txt` (from https://reptile-database.reptarium.cz/data/).
+- `05_names_worklist.py` refreshes the names spreadsheet with every name in the database.
+- Step 01 expects the Reptile Database checklist and synonym files (from https://reptile-database.reptarium.cz/data/).
 
 ---
 
-## Known gaps and next steps
+## Contributing
 
-- **Expert review** of venom status, venom types, bite symptoms, first aid and look-alikes (requested Dec 2026).
-- **Indian-language names**: more names, and checks by native speakers.
-- **688 red boxes**: mostly rarely seen species whose natural history isn't published yet. Each snake's own species
-  description is the best place to look.
-- **GBIF citation DOI**: a GBIF download DOI still needs to be created, so the GBIF data can be cited properly.
+Corrections and new facts are very welcome, especially from **herpetologists, snake rescuers, researchers and native
+speakers**. Full guide: **[CONTRIBUTING.md](CONTRIBUTING.md)**. In short:
+
+- **Facts:** add them to `data/curated/species_facts.csv`, in empty boxes only, with your source in `sources`.
+  [`missing_data.xlsx`](data/curated/missing_data.xlsx) shows what each snake still needs.
+- **Names:** add them to `data/curated/india_names_worklist.csv`, in the language's own script. Separate names with
+  `;`, and optionally add how it sounds after `|`, e.g. `நல்ல பாம்பு|Nalla paambu`.
+- **Venom data:** expert reviewers are credited by name (or stay anonymous if they prefer). Please get in touch.
+- **Found a mistake?** [Open an issue](https://github.com/Shashwat-06/indian-snake-database/issues) with your source.
+
+---
+
+## Known gaps and roadmap
+
+- **Expert review** of venom status, venom types, bite symptoms, first aid and look-alikes (requested December 2026).
+- **Indian-language names:** more names, and checks by native speakers. Hindi labels for the website.
+- **688 red boxes:** mostly rarely seen species whose natural history isn't published yet.
+- **Photos:** openly licensed photos for each species.
+- **GBIF citation DOI** for the GBIF records used.
 - 504 species worldwide are new or renamed since 2020, so they have no countries or common names yet.
-- Indian state lists record confirmed reports, not full ranges.
-- Planned: more species data, expert-checked venom information, and a hosted public API.
 
 ---
 
 ## Licence
 
-- **Code** (`scripts/`, `api/`, `web/`): MIT. See [LICENSE](LICENSE).
-- **Data** (`snakes.db`, `data/curated/`, `web/data/`): **CC BY-SA 4.0**. See [LICENSE-DATA.md](LICENSE-DATA.md).
-  You may use it for any purpose, including commercially, as long as you:
-  1. credit this project (and say if you changed the data),
-  2. credit its sources, especially The Reptile Database and GBIF (see [Credits](#credit-lines-required-by-cc-by-40)), and
-  3. share adapted data under the same licence.
-- Third-party input files in `data/` keep their own licences (table in LICENSE-DATA.md).
+| Part | Licence | You must |
+|---|---|---|
+| **Data**: `snakes.db`, `data/curated/`, `web/data/`, API responses | [CC BY-SA 4.0](LICENSE-DATA.md) | credit the project and its sources, say if you changed it, and share changes under the same licence |
+| **Code**: `scripts/`, `api/`, `web/` | [MIT](LICENSE) | keep the copyright notice |
+| Third-party input files in `data/` | their own licences (table in [LICENSE-DATA.md](LICENSE-DATA.md)) | follow each licence |
 
 ## How to cite
 
-> Shashwat (2026). *Indian Snake Database*, version 0.2. https://github.com/Shashwat-06/indian-snake-database
+> Shashwat (2026). *Indian Snake Database* (version 0.2) [Data set and software].
+> https://github.com/Shashwat-06/indian-snake-database
 
-GitHub's **"Cite this repository"** button (from `CITATION.cff`) gives this in APA and BibTeX. Please also credit
-the underlying sources, as shown in [Credits](#credit-lines-required-by-cc-by-40).
+```bibtex
+@misc{shashwat2026indiansnakes,
+  author       = {Shashwat},
+  title        = {Indian Snake Database},
+  year         = {2026},
+  version      = {0.2},
+  howpublished = {\url{https://github.com/Shashwat-06/indian-snake-database}},
+  note         = {Data licensed CC BY-SA 4.0}
+}
+```
+
+Please also credit the underlying sources (see [Credit lines](#credit-lines-required-by-cc-by-40)).
 
 ## Author and contact
 
 Built and maintained by **Shashwat**.
 
-- Email: [work.shashwatojha@gmail.com](mailto:work.shashwatojha@gmail.com)
-- LinkedIn: [linkedin.com/in/shashwat006](https://www.linkedin.com/in/shashwat006/)
-- X: [@shashwat_06_](https://x.com/shashwat_06_)
-- GitHub: [Shashwat-06](https://github.com/Shashwat-06)
+- 📧 Email: [work.shashwatojha@gmail.com](mailto:work.shashwatojha@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/shashwat006](https://www.linkedin.com/in/shashwat006/)
+- 𝕏 X: [@shashwat_06_](https://x.com/shashwat_06_)
+- 🐙 GitHub: [Shashwat-06](https://github.com/Shashwat-06)
 
 This project is still in development. I'd especially like to hear from:
 - herpetologists and toxinologists who can review the venom and safety data (reviewers are credited by name),
 - snake rescuers and native speakers who can add or check local names,
+- organisations working on snakebite awareness who'd like to use the data,
 - anyone who wants to use the data in an app, a study or for awareness work.
 
-For corrections, please [open an issue](https://github.com/Shashwat-06/indian-snake-database/issues) with your source.
+## Acknowledgements
+
+This project stands on the work of The Reptile Database, the Zoological Survey of India, SquamBase and ReptTraits,
+Wikidata, GBIF and its data publishers, and the many herpetologists whose papers and books are cited in the
+appendix.
 
 ---
 
-## Sources and citations
+## Appendix: sources and data decisions
+
+Everything below records exactly where the data came from and every judgement call made while compiling it, so
+reviewers can check it.
+
 
 Only **facts** are taken from these sources (names, classification, countries, reproduction, venom status).
 No descriptive text (diagnoses, comments, articles) is copied; all notes are written in our own words.

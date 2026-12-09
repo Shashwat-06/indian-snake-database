@@ -11,6 +11,8 @@ The **data** in this repository is licensed under the
 - `snakes.db`
 - everything in `data/curated/`
 - the exported JSON in `web/data/`
+- the text and facts shown on the website (https://indian-snakes.vercel.app)
+- responses from the API (https://indian-snakes-api.vercel.app)
 
 The **code** (`scripts/`, `api/`, `web/` apart from `web/data/`) is licensed under the MIT licence. See `LICENSE`.
 
@@ -18,10 +20,11 @@ The **code** (`scripts/`, `api/`, `web/` apart from `web/data/`) is licensed und
 
 You may copy, share and adapt the data for any purpose, including commercial use, as long as you:
 
-1. **Give credit.** Name the project and its author, link to the repository, and say whether you changed the data.
-   Suggested credit line:
+1. **Give credit.** Wherever the data is used or shown (an app's About screen, a website footer, a paper, a report, a
+   dataset or model description), name the project and its author, link to the repository, and say whether you
+   changed the data. Use this credit line or equivalent:
 
-   > Data: Indian Snake Database by Shashwat (https://github.com/Shashwat-06/indian-snake-database), CC BY-SA 4.0.
+   > Data: Indian Snake Database by Shashwat (https://github.com/Shashwat-06/indian-snake-database), licensed CC BY-SA 4.0.
 
 2. **Credit the underlying sources.** In particular The Reptile Database (CC BY 4.0) and GBIF.org. The exact credit
    lines are in the README under "Credits", and in the API at `/credits`.

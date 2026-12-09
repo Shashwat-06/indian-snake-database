@@ -1,0 +1,19 @@
+Indian Snake Database
+Copyright (c) 2026 Shashwat
+https://github.com/Shashwat-06/indian-snake-database · https://indian-snakes.vercel.app
+
+Code (scripts/, api/, web/) is licensed under the MIT License (see LICENSE).
+Data (snakes.db, data/curated/, web/data/, API responses) is licensed under CC BY-SA 4.0 (see LICENSE-DATA.md).
+
+If you use, copy or adapt this project, keep this notice and credit:
+  "Data: Indian Snake Database by Shashwat (https://github.com/Shashwat-06/indian-snake-database), licensed CC BY-SA 4.0."
+
+This project includes data from:
+  - The Reptile Database (Uetz, P., Freed, P., Aguilar, R., Reyes, F., Kudera, J. & Hošek, J., eds.),
+    www.reptile-database.org, CC BY 4.0
+  - GBIF.org and its data publishers (CC0 / CC BY 4.0 records only)
+  - Wikidata (CC0) and SquamBase (Meiri 2024, CC0)
+  - Checklist of Fauna of India: Reptilia v2.0 (Zoological Survey of India, 2025)
+Facts from books and papers are written in the project's own words; each is cited in data/curated/species_facts.csv.
+
+Not medical advice. After any snakebite, go to the nearest hospital with anti-snake venom.

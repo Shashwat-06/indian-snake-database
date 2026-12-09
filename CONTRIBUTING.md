@@ -4,6 +4,7 @@ Thank you for helping. This project is still in development, and the most useful
 **herpetologists, snake rescuers, researchers and native speakers** of Indian languages.
 
 Questions first? Email **Shashwat** at work.shashwatojha@gmail.com, or open an issue.
+Website: https://indian-snakes.vercel.app · API: https://indian-snakes-api.vercel.app/docs
 
 ## Ground rules
 
@@ -40,6 +41,8 @@ name (or kept anonymous if they prefer). Please get in touch by email.
 ## After editing
 
 Rebuild the database and the website data (see "Rebuild the database" in the README), then open a pull request.
+By contributing, you agree that your contribution is released under the project's licences (data: CC BY-SA 4.0,
+code: MIT). Contributors are credited in the repository history and, for expert reviews, by name in the data.
 If you can't run the scripts, just send the edited CSV. That's fine.
 
 ## Code of conduct

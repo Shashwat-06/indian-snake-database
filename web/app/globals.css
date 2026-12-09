@@ -215,7 +215,7 @@ details summary { cursor: pointer; color: var(--forest); font-size: 0.9rem; marg
 .anchor { position: relative; top: -12px; }
 
 .finder { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
-.finder-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.finder-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
 .finder label > span { display: block; font-size: 0.8rem; font-weight: 600; color: var(--ink-soft); margin-bottom: 4px; }
 .finder select, .finder input[type="search"] { font: inherit; font-size: 1rem; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); width: 100%; }
 .finder-state { flex: 1 1 240px; }

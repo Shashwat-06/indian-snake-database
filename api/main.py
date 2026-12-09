@@ -1,7 +1,9 @@
 """
 Snake API (read-only). Built with FastAPI; all database work is in queries.py.
 
-Run on your computer (from inside the snakedb folder):
+Live: https://indian-snakes-api.vercel.app (docs at /docs). Website: https://indian-snakes.vercel.app
+
+Run on your computer (from the repository root):
     pip3 install -r api/requirements.txt
     uvicorn api.main:app --reload
 Then open http://127.0.0.1:8000/app to browse the data, or http://127.0.0.1:8000/docs to try every endpoint.
@@ -21,25 +23,47 @@ from . import queries
 DB_PATH = os.environ.get("SNAKEDB_PATH", str(Path(__file__).resolve().parent.parent / "snakes.db"))
 con = queries.connect(DB_PATH)
 
+ATTRIBUTION = ("Data: Indian Snake Database by Shashwat (https://github.com/Shashwat-06/indian-snake-database), "
+               "CC BY-SA 4.0. Sources: see /credits.")
+
 app = FastAPI(
-    title="Snake API",
-    version="0.1",
+    title="Indian Snake Database API",
+    version="0.2",
     description=(
         "Facts about the world's snakes, with a focus on India: venom and first aid, identification, "
-        "where they live, and names in Indian languages.\n\n"
+        "where they live, and names in Indian languages. Website: https://indian-snakes.vercel.app\n\n"
         "**Safety:** venom information is not yet checked by an expert. Anything 'Unknown' or "
-        "'Probably harmless' must be treated as venomous if you are not sure which snake it was.\n\n"
-        "Data credits: see `/credits`."
+        "'Probably harmless' must be treated as venomous if you are not sure which snake it was. "
+        "Not medical advice.\n\n"
+        "**Credit required (CC BY-SA 4.0):** if you use this data, credit *Indian Snake Database by Shashwat* "
+        "with a link to https://github.com/Shashwat-06/indian-snake-database, and show the source credits "
+        "from `/credits`."
     ),
+    contact={"name": "Shashwat", "email": "work.shashwatojha@gmail.com",
+             "url": "https://github.com/Shashwat-06/indian-snake-database"},
+    license_info={"name": "Data: CC BY-SA 4.0 · Code: MIT", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
 )
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET"], allow_headers=["*"],
+                   expose_headers=["X-Data-License", "X-Attribution"])
+
+
+@app.middleware("http")
+async def credit_headers(request, call_next):
+    """Every response says how the data is licensed and who to credit."""
+    response = await call_next(request)
+    response.headers["X-Data-License"] = "CC-BY-SA-4.0"
+    response.headers["X-Attribution"] = "Indian Snake Database by Shashwat; see /credits"
+    return response
 
 VENOM_VALUES = list(queries.VENOM_LABELS)
 
 
 @app.get("/", tags=["info"])
 def home():
-    return {"name": "Snake API", "version": "0.1", "docs": "/docs", "viewer": "/app", "credits": "/credits",
+    return {"name": "Indian Snake Database API", "version": "0.2", "docs": "/docs", "viewer": "/app",
+            "credits": "/credits", "website": "https://indian-snakes.vercel.app",
+            "licence": "Data CC BY-SA 4.0, code MIT", "attribution": ATTRIBUTION,
+            "warning": "Not medical advice. Venom information is not yet checked by an expert.",
             **queries.stats(con)}
 
 
